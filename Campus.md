@@ -67,6 +67,6 @@ Créer un autre Campus ne remplace pas vos projets existants.
 
 Les données sont fictives. Certaines tables se modifient uniquement depuis **Données** ou **SQL**.
 
-Le scénario automatisé vérifie les profils, les notes, les messages et la restauration : [test du Campus](https://github.com/Bastian-Noel/ALWIS/blob/d81eebb3376ae2a7e084ada15ff7cfced199a324/tests/browser/school-scenario.mjs).
+Le scénario automatisé vérifie les profils, les notes, les messages et la restauration : [test du Campus](https://github.com/Bastian-Noel/ALWIS/blob/119ff76587bb189ec30cbd9ad1871513ec1670e5/tests/browser/school-scenario.mjs).
 
 </details>
