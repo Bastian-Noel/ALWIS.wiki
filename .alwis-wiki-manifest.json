@@ -1,0 +1,26 @@
+{
+  "source_revision": "1c807f422982ba995f5ce83bb8f90003943dd188",
+  "files": [
+    "Architecture.md",
+    "Campus.md",
+    "Compatibilite.md",
+    "Contribuer.md",
+    "Editeur-et-sauvegardes.md",
+    "Home.md",
+    "Installation.md",
+    "Notes-compatibilite.md",
+    "Notes-studio.md",
+    "Performance.md",
+    "Premiers-pas.md",
+    "Publication-du-wiki.md",
+    "Publication.md",
+    "_Footer.md",
+    "_Sidebar.md",
+    "assets/docs/images/alwis-code-dark.png",
+    "assets/docs/images/alwis-code-light.png",
+    "assets/docs/images/alwis-data-light.png",
+    "assets/docs/images/alwis-sessions.png",
+    "assets/docs/images/alwis-start-dark.png",
+    "assets/docs/images/alwis-start.png"
+  ]
+}
