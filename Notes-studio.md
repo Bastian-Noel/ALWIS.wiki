@@ -18,7 +18,7 @@ Accueil ouvre un nom existant ou crée un projet vide. Les 40 derniers projets o
 
 Dans Code, l’arborescence est à droite sur grand écran et au-dessus de l’éditeur sur petit écran. Les onglets de fichiers utilisent une seule instance CodeMirror : chaque fichier conserve son brouillon et sa sélection. Création, renommage, suppression, recherche et remplacement restent disponibles. Un fichier fait au plus 1 Mio UTF-8 ; les binaires ne sont pas interprétés comme du texte. Les écritures vérifient la version de départ pour refuser l’écrasement d’une modification concurrente.
 
-Tab accepte la suggestion visible, sinon indente. Entrée insère un retour à la ligne avec indentation ; elle n’accepte pas une suggestion. Les balises HTML se ferment automatiquement. Le parseur mixte choisit la complétion selon la zone PHP, HTML, JavaScript ou CSS, y compris JavaScript dans une balise script d’un fichier PHP. La complétion jQuery utilise les définitions internes sans ajouter ces fichiers au projet. Ctrl+Espace ouvre les suggestions et Ctrl+S écrit le fichier courant. Le bouton Sauvegarder écrit les brouillons des onglets ouverts avant de sauvegarder le projet.
+Tab accepte la suggestion visible, sinon indente. Entrée insère un retour à la ligne avec indentation ; elle n’accepte pas une suggestion. Les balises HTML se ferment automatiquement. Le parseur mixte choisit la complétion selon la zone PHP, HTML, JavaScript ou CSS, y compris JavaScript dans une balise script d’un fichier PHP. La complétion jQuery utilise les définitions internes sans ajouter ces fichiers au projet. Ctrl+Espace ouvre les suggestions et Ctrl+S et le bouton Enregistrer écrivent tous les brouillons puis conservent le projet dans ce navigateur.
 
 PHP utilise PHPantom Rust/WASM, HTML SuperHTML, JavaScript SWC/WASM et TypeScript pour les types. Il n’y a pas de deuxième interpréteur PHP dédié à la complétion. Les diagnostics PHP sémantiques exhaustifs, Composer et les transformations de code à grande échelle ne sont pas ceux d’un VS Code complet.
 
@@ -115,9 +115,9 @@ Instruction utilisateur : terminer d'abord PHP pour les projets simples et conso
 
 Premier lot PHP : filter, ctype, tokenizer, fileinfo, mbstring et iconv, avec preuves de validation, Unicode, types MIME et encodages. Le sous-module mbregex dépend d'Oniguruma et n'est pas promis par l'activation de mbstring sans cette dépendance.
 
-**Surface procédurale complétée :** [106 fonctions enregistrées avec politiques explicites et limites](https://github.com/Bastian-Noel/ALWIS/blob/1c807f422982ba995f5ce83bb8f90003943dd188/engine/fusion/MYSQLI-106-RECEIPT.md).
+**Surface procédurale complétée :** [106 fonctions enregistrées avec politiques explicites et limites](https://github.com/Bastian-Noel/ALWIS/blob/d81eebb3376ae2a7e084ada15ff7cfced199a324/engine/fusion/MYSQLI-106-RECEIPT.md).
 
-**Premier lot livré :** ces six extensions, types numériques PDO avec stringify et conservation des valeurs exactes, savepoints MySQLi procéduraux/objet. Preuves et limites : [PHP essentiel](https://github.com/Bastian-Noel/ALWIS/blob/1c807f422982ba995f5ce83bb8f90003943dd188/engine/fusion/PHP-ESSENTIALS-RECEIPT.md). Les lignes suivantes restent le travail à poursuivre ; ce lot ne clôt pas toute la phase 1.
+**Premier lot livré :** ces six extensions, types numériques PDO avec stringify et conservation des valeurs exactes, savepoints MySQLi procéduraux/objet. Preuves et limites : [PHP essentiel](https://github.com/Bastian-Noel/ALWIS/blob/d81eebb3376ae2a7e084ada15ff7cfced199a324/engine/fusion/PHP-ESSENTIALS-RECEIPT.md). Les lignes suivantes restent le travail à poursuivre ; ce lot ne clôt pas toute la phase 1.
 
 Compléter ensuite les besoins de fichiers et documents (zlib/ZIP, DOM/XML/SimpleXML) avec dépendances épinglées. Décider des ajouts crypto/images selon les projets de référence. Conserver les sources, recettes et témoins précédents ; mesurer le coût des extensions avant de définir d'autres profils.
 
@@ -127,7 +127,7 @@ Sortie : petits projets PHP CRUD/authentification/upload importés sans réécri
 
 ## 2. Vrai éditeur de site
 
-**Lot livré :** CodeMirror, arborescence et opérations de fichiers, recherche/remplacement, services PHP/HTML/SWC, déclarations jQuery internes, cycle de vie et protections des écritures. [Fonctions et limites actuelles](https://github.com/Bastian-Noel/ALWIS/blob/1c807f422982ba995f5ce83bb8f90003943dd188/apps/studio/editor/README.md).
+**Lot livré :** CodeMirror, arborescence et opérations de fichiers, recherche/remplacement, services PHP/HTML/SWC, déclarations jQuery internes, cycle de vie et protections des écritures. [Fonctions et limites actuelles](https://github.com/Bastian-Noel/ALWIS/blob/d81eebb3376ae2a7e084ada15ff7cfced199a324/apps/studio/editor/README.md).
 
 Approfondir les diagnostics PHP sémantiques, le contexte Composer, les diagnostics des documents mixtes, les opérations sur dossiers et l’endurance des services ; compléter les vérifications lecteurs d’écran et Safari.
 
@@ -148,8 +148,8 @@ Dans **Données → Structure**, « Colonne » ouvre le formulaire complet : typ
 
 La grille distingue les valeurs exactes ; les binaires s’affichent en hexadécimal et ont leur éditeur dédié. « Insérer avec options » distingue DEFAULT, NULL, texte vide et binaire. Une modification/suppression vérifie les valeurs originales de la ligne. Le schéma conserve les clés composées et propose un formulaire utilisable au clavier en complément du glisser-déposer.
 
-« Enregistrer » applique les brouillons aux fichiers lus par PHP. « Sauvegarder » conserve le projet dans ce navigateur et redémarre le moteur. « Fermer sans sauvegarder » abandonne les modifications du moteur depuis le dernier checkpoint ; les brouillons locaux restent récupérables. Le ZIP inclut les fichiers et les bases utilisateur, même lorsque SQL est dormant après une sauvegarde. Les sessions clientes restent exclues des ZIP.
+« Enregistrer » applique tous les brouillons aux fichiers lus par PHP et conserve le projet dans ce navigateur. « Fermer sans enregistrer » abandonne les modifications du moteur depuis le dernier checkpoint ; les brouillons locaux restent récupérables. Le ZIP inclut les fichiers et les bases utilisateur, même lorsque SQL est dormant après une sauvegarde. Les sessions clientes restent exclues des ZIP.
 
 Les anciens ZIP applicatifs publiés avant ALWIS gardent leur interface d’origine. Les captures actuelles sont celles du code source ALWIS ; elles ne modifient pas rétroactivement ces versions.
 
-[Consolidation PDO/MySQLi et cycle des projets](https://github.com/Bastian-Noel/ALWIS/blob/1c807f422982ba995f5ce83bb8f90003943dd188/packages/php-native/stability.md) : défaut reproduit de réservation des buffers, contrôles de transactions et curseurs, ouverture concurrente et optimisation du montage de la console SQL.
+[Consolidation PDO/MySQLi et cycle des projets](https://github.com/Bastian-Noel/ALWIS/blob/d81eebb3376ae2a7e084ada15ff7cfced199a324/packages/php-native/stability.md) : défaut reproduit de réservation des buffers, contrôles de transactions et curseurs, ouverture concurrente et optimisation du montage de la console SQL.

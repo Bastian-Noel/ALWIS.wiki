@@ -52,7 +52,7 @@ Un petit site scolaire déjà rempli : élèves, cours, notes, messages, bibliot
 
 ## Garder vos essais
 
-Cliquez sur **Sauvegarder le projet**, puis sur **Exporter ZIP** pour une copie sur le PC.
+Cliquez sur **Enregistrer**, puis sur **Exporter ZIP** pour une copie sur le PC.
 Créer un autre Campus ne remplace pas vos projets existants.
 
 <details>
@@ -67,6 +67,6 @@ Créer un autre Campus ne remplace pas vos projets existants.
 
 Les données sont fictives. Certaines tables se modifient uniquement depuis **Données** ou **SQL**.
 
-Le scénario automatisé vérifie les profils, les notes, les messages et la restauration : [test du Campus](https://github.com/Bastian-Noel/ALWIS/blob/1c807f422982ba995f5ce83bb8f90003943dd188/tests/browser/school-scenario.mjs).
+Le scénario automatisé vérifie les profils, les notes, les messages et la restauration : [test du Campus](https://github.com/Bastian-Noel/ALWIS/blob/d81eebb3376ae2a7e084ada15ff7cfced199a324/tests/browser/school-scenario.mjs).
 
 </details>
