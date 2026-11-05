@@ -1,3 +1,3 @@
-[Accueil](https://github.com/Bastian-Noel/ALWIS/wiki/Home) · [Sources de la documentation](https://github.com/Bastian-Noel/ALWIS/tree/main/docs) · [Version 1901370](https://github.com/Bastian-Noel/ALWIS/commit/190137030157e4c24cdd182a3b6fe8dfe972d4b8)
+[Accueil](https://github.com/Bastian-Noel/ALWIS/wiki/Home) · [Sources de la documentation](https://github.com/Bastian-Noel/ALWIS/tree/main/docs) · [Version 2320be1](https://github.com/Bastian-Noel/ALWIS/commit/2320be1ab95ca5f8cb61b561a343781324a66881)
 
 Documentation publiée automatiquement. Pour la corriger, modifiez les fichiers du dépôt.
