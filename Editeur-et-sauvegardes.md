@@ -141,7 +141,7 @@ Le dossier et le ZIP passent par le même écran de préparation **avant tout ch
 
 Le ZIP est inspecté par son répertoire central ; seuls les fichiers choisis sont décompressés et contrôlés par CRC. Une archive de plus de 65 Mio peut donc être ouverte si les fichiers retenus respectent le budget. ZIP64 et multi-volumes restent non pris en charge, l’analyse est limitée à 50 000 entrées et 16 Mio de métadonnées. Les liens symboliques, fichiers chiffrés et compressions non prises en charge sont signalés comme non importables. Les chemins dangereux et archives corrompues sont refusés. Les sauvegardes SQL internes d’ALWIS sont conservées ensemble, jamais retirées par le tri automatique.
 
-Les fichiers retenus sont écrits successivement dans OPFS ; PHP ne reçoit que leurs métadonnées et lit leur contenu à la demande. Les budgets d’édition et des fichiers modifiés restent distincts. Voir [stockage OPFS et limites](https://github.com/Bastian-Noel/ALWIS/blob/1e8a8ef2833a944a2cf3c91fa57b79e5c2d4e590/docs/storage-opfs.md).
+Les fichiers retenus sont écrits successivement dans OPFS ; PHP ne reçoit que leurs métadonnées et lit leur contenu à la demande. Les budgets d’édition et des fichiers modifiés restent distincts. Voir [stockage OPFS et limites](https://github.com/Bastian-Noel/ALWIS/blob/8d75d2b8eae68b7ffede236246ce9ed4c8217990/docs/storage-opfs.md).
 
 </details>
 
@@ -200,7 +200,7 @@ Les règles de suppression et de modification d’une relation affichent leur mo
 
 Lorsqu’une modification de cellule échoue sur une valeur ou une contrainte reconnue, la saisie reste affichée avec son explication. Échap annule la saisie. Les refus de relation proposent d’ouvrir la table concernée ; une opération bloquée sur la table référencée peut aussi proposer de configurer la propagation dans le formulaire de relation. Ce choix doit être confirmé et ne rejoue pas automatiquement l’opération. Les suppressions bloquées indiquent le nombre réellement supprimé avant le blocage.
 
-L’examen rapide de la RAM et les pistes non engagées sont décrits dans [Mémoire](https://github.com/Bastian-Noel/ALWIS/blob/1e8a8ef2833a944a2cf3c91fa57b79e5c2d4e590/docs/memory-quick-review.md).
+L’examen rapide de la RAM et les pistes non engagées sont décrits dans [Mémoire](https://github.com/Bastian-Noel/ALWIS/blob/8d75d2b8eae68b7ffede236246ce9ed4c8217990/docs/memory-quick-review.md).
 
 ## Vérifier ou réparer la version du site
 

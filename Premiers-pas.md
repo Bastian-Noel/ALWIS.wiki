@@ -2,7 +2,7 @@
 
 # Vos premiers pas avec ALWIS
 
-[← Accueil](https://github.com/Bastian-Noel/ALWIS/wiki/Installation) · [Éditeur et sauvegardes](https://github.com/Bastian-Noel/ALWIS/wiki/Editeur-et-sauvegardes) · [Exemple Campus](https://github.com/Bastian-Noel/ALWIS/wiki/Campus) · [Stockage et gros projets](https://github.com/Bastian-Noel/ALWIS/blob/1e8a8ef2833a944a2cf3c91fa57b79e5c2d4e590/docs/storage-opfs.md) · [Déploiement serveur](https://github.com/Bastian-Noel/ALWIS/wiki/Serveur-Docker)
+[← Accueil](https://github.com/Bastian-Noel/ALWIS/wiki/Installation) · [Éditeur et sauvegardes](https://github.com/Bastian-Noel/ALWIS/wiki/Editeur-et-sauvegardes) · [Exemple Campus](https://github.com/Bastian-Noel/ALWIS/wiki/Campus) · [Stockage et gros projets](https://github.com/Bastian-Noel/ALWIS/blob/8d75d2b8eae68b7ffede236246ce9ed4c8217990/docs/storage-opfs.md) · [Déploiement serveur](https://github.com/Bastian-Noel/ALWIS/wiki/Serveur-Docker)
 
 ## 1. Créer un projet
 
