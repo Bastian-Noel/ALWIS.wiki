@@ -2,7 +2,7 @@
 
 # Vos premiers pas avec ALWIS
 
-[← Accueil](https://github.com/Bastian-Noel/ALWIS/wiki/Installation) · [Éditeur et sauvegardes](https://github.com/Bastian-Noel/ALWIS/wiki/Editeur-et-sauvegardes) · [Exemple Campus](https://github.com/Bastian-Noel/ALWIS/wiki/Campus) · [Stockage et gros projets](https://github.com/Bastian-Noel/ALWIS/blob/3aa5250ef32f1e7e270b7744b079dc6741f64683/docs/storage-opfs.md)
+[← Accueil](https://github.com/Bastian-Noel/ALWIS/wiki/Installation) · [Éditeur et sauvegardes](https://github.com/Bastian-Noel/ALWIS/wiki/Editeur-et-sauvegardes) · [Exemple Campus](https://github.com/Bastian-Noel/ALWIS/wiki/Campus) · [Stockage et gros projets](https://github.com/Bastian-Noel/ALWIS/blob/2fee93d701acc6bc8095cc6d92c78039941b867e/docs/storage-opfs.md)
 
 ## 1. Créer un projet
 
