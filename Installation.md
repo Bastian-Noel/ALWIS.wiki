@@ -11,7 +11,7 @@ Tout dans le navigateur, avec un éditeur et une base MariaDB.
 [![Validation](https://github.com/Bastian-Noel/ALWIS/actions/workflows/check.yml/badge.svg)](https://github.com/Bastian-Noel/ALWIS/actions/workflows/check.yml)
 [![Préversion](https://img.shields.io/badge/statut-pr%C3%A9version-9a6700)](https://github.com/Bastian-Noel/ALWIS/releases)
 
-[Wiki](https://github.com/Bastian-Noel/ALWIS/wiki) · [Premiers pas](#démarrer) · [Guide illustré](https://github.com/Bastian-Noel/ALWIS/wiki/Premiers-pas) · [Exemple Campus](https://github.com/Bastian-Noel/ALWIS/wiki/Campus)
+[Wiki](https://github.com/Bastian-Noel/ALWIS/wiki) · [Premiers pas](#démarrer) · [Guide illustré](https://github.com/Bastian-Noel/ALWIS/wiki/Premiers-pas) · [Exemple Campus](https://github.com/Bastian-Noel/ALWIS/wiki/Campus) · [Image Docker](https://github.com/Bastian-Noel/ALWIS/wiki/Serveur-Docker)
 
 </div>
 
@@ -33,6 +33,8 @@ Tout dans le navigateur, avec un éditeur et une base MariaDB.
 > [!TIP]
 > Aucune installation de PHP ou de MariaDB n’est nécessaire.
 > Le [guide illustré](https://github.com/Bastian-Noel/ALWIS/wiki/Premiers-pas) vous accompagne ensuite.
+
+Pour héberger ALWIS sur votre propre serveur, choisissez la [distribution Docker](https://github.com/Bastian-Noel/ALWIS/wiki/Serveur-Docker). Elle est publiée après le build statique et a une page de configuration protégée.
 
 ## Où aller ?
 

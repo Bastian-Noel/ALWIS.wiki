@@ -2,6 +2,12 @@
 
 # Architecture et décisions
 
+## Distributions
+
+Le paquet statique est l’édition classique : les fichiers sont hébergés en statique et PHP/MariaDB tournent en WASM dans chaque navigateur. L’édition Docker fournit un serveur HTTP Node.js et une page d’administration protégée ; elle conserve les mêmes frontières d’exécution et stocke sa configuration d’instance dans SQLite. L’image serveur est construite après validation et publication du paquet statique, depuis son artefact immuable.
+
+Cette première image ne constitue pas encore le serveur collaboratif décrit dans [la spécification P2P](https://github.com/Bastian-Noel/ALWIS/wiki/Collaboration-P2P). Les salles Yjs, invitations, autorisations, présence, partage des outils SQL et transferts WebRTC demandent une implémentation et des preuves distinctes. La décision actuelle est SQLite sans Redis ni conteneur MariaDB distant.
+
 
 ## Architecture cible
 
@@ -111,7 +117,7 @@ La recréation d'un moteur ne doit **jamais rejouer automatiquement** une requê
 
 ## Preuves et limites
 
-Le démarrage paresseux est implémenté par `pbl_mysql_init_owner()` dans `packages/sql-native/src/pbl_mysql.c`, commun aux pilotes natifs et à la console. Les [preuves natives](https://github.com/Bastian-Noel/ALWIS/blob/2fee93d701acc6bc8095cc6d92c78039941b867e/engine/fusion/NATIVE-RUNTIME-RECEIPT.md) et les [preuves de sauvegarde/récupération](https://github.com/Bastian-Noel/ALWIS/blob/2fee93d701acc6bc8095cc6d92c78039941b867e/engine/fusion/STORAGE-RECOVERY-RECEIPT.md) décrivent les scénarios exécutés. L'abort du redémarrage SQL dans la même instance est conservé comme échec expérimental.
+Le démarrage paresseux est implémenté par `pbl_mysql_init_owner()` dans `packages/sql-native/src/pbl_mysql.c`, commun aux pilotes natifs et à la console. Les [preuves natives](https://github.com/Bastian-Noel/ALWIS/blob/1e8a8ef2833a944a2cf3c91fa57b79e5c2d4e590/engine/fusion/NATIVE-RUNTIME-RECEIPT.md) et les [preuves de sauvegarde/récupération](https://github.com/Bastian-Noel/ALWIS/blob/1e8a8ef2833a944a2cf3c91fa57b79e5c2d4e590/engine/fusion/STORAGE-RECOVERY-RECEIPT.md) décrivent les scénarios exécutés. L'abort du redémarrage SQL dans la même instance est conservé comme échec expérimental.
 
 Un mode de préchauffage explicite « PHP + MariaDB dès l'ouverture » pourra appeler le même chemin natif ; il n'existe pas encore de sélecteur de mode dans l'interface. Une reconstruction imposée lors de la première activation n'apporterait ici aucun avantage démontré. Les économies de RAM navigateur restent à mesurer séparément de la capacité WASM et du tas occupé.
 

@@ -1,8 +1,9 @@
 {
-  "source_revision": "2fee93d701acc6bc8095cc6d92c78039941b867e",
+  "source_revision": "1e8a8ef2833a944a2cf3c91fa57b79e5c2d4e590",
   "files": [
     "Architecture.md",
     "Campus.md",
+    "Collaboration-P2P.md",
     "Compatibilite.md",
     "Contribuer.md",
     "Editeur-et-sauvegardes.md",
@@ -14,6 +15,7 @@
     "Premiers-pas.md",
     "Publication-du-wiki.md",
     "Publication.md",
+    "Serveur-Docker.md",
     "_Footer.md",
     "_Sidebar.md",
     "assets/apps/studio/social-card.png",

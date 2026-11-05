@@ -14,11 +14,13 @@
 - [Architecture](https://github.com/Bastian-Noel/ALWIS/wiki/Architecture)
 - [Performance et mémoire](https://github.com/Bastian-Noel/ALWIS/wiki/Performance)
 - [Hébergement et publication](https://github.com/Bastian-Noel/ALWIS/wiki/Publication)
-- [Publication du wiki](https://github.com/Bastian-Noel/ALWIS/wiki/Publication-du-wiki)
+- [Déployer l’édition serveur](https://github.com/Bastian-Noel/ALWIS/wiki/Serveur-Docker)
+- [Collaboration en direct](https://github.com/Bastian-Noel/ALWIS/wiki/Collaboration-P2P)
 
 <details>
 <summary>Archives techniques</summary>
 
+- [Publication du wiki](https://github.com/Bastian-Noel/ALWIS/wiki/Publication-du-wiki)
 - [Notes historiques du studio](https://github.com/Bastian-Noel/ALWIS/wiki/Notes-studio)
 - [Notes historiques de compatibilité](https://github.com/Bastian-Noel/ALWIS/wiki/Notes-compatibilite)
 
