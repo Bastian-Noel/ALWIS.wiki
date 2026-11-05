@@ -133,6 +133,8 @@ La mention **Projet ouvert · dossier PC**, au-dessus du nom du dossier, indique
 - Les gros fichiers peuvent être importés sans être éditables.
 - Sans accès aux dossiers dans votre navigateur, utilisez un ZIP.
 
+Les tailles et le nombre de fichiers sont vérifiés avant de charger leur contenu. Si une limite est dépassée, **Dossier non ouvert** indique le fichier ou le seuil concerné. Aucun projet n’est créé et aucun fichier du PC n’est modifié. Le bouton **Choisir un autre dossier** permet de recommencer avec un dossier plus petit.
+
 </details>
 
 [← Retour au guide](https://github.com/Bastian-Noel/ALWIS/wiki/Premiers-pas) · [Compatibilité](https://github.com/Bastian-Noel/ALWIS/wiki/Compatibilite)
@@ -190,4 +192,4 @@ Les règles de suppression et de modification d’une relation affichent leur mo
 
 Lorsqu’une modification de cellule échoue sur une valeur ou une contrainte reconnue, la saisie reste affichée avec son explication. Échap annule la saisie. Les refus de relation proposent d’ouvrir la table concernée ; une opération bloquée sur la table référencée peut aussi proposer de configurer la propagation dans le formulaire de relation. Ce choix doit être confirmé et ne rejoue pas automatiquement l’opération. Les suppressions bloquées indiquent le nombre réellement supprimé avant le blocage.
 
-L’examen rapide de la RAM et les pistes non engagées sont décrits dans [Mémoire](https://github.com/Bastian-Noel/ALWIS/blob/2b585444fea4943165151aba37a9e49aef83009b/docs/memory-quick-review.md).
+L’examen rapide de la RAM et les pistes non engagées sont décrits dans [Mémoire](https://github.com/Bastian-Noel/ALWIS/blob/a14c4d10c1fa2b26cfe19223e43ba748e595bb00/docs/memory-quick-review.md).
