@@ -1,73 +1,27 @@
-<!-- Generated from README.md; edit the repository source. -->
+# Bienvenue dans ALWIS
 
-<div align="center">
+**Écrivez du PHP, testez votre site et explorez vos données — directement dans le navigateur.**
 
-# ALWIS
+[Ouvrir ALWIS](https://studio.mmi.place/) · [Installer ALWIS](https://github.com/Bastian-Noel/ALWIS/wiki/Installation) · [Voir les versions](https://github.com/Bastian-Noel/ALWIS/releases)
 
-**Écrivez du PHP. Testez votre site. Explorez vos données.**
+![L’atelier ALWIS avec la création de projet, l’import ZIP et l’ouverture d’un dossier.](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-start.png)
 
-Tout dans le navigateur, avec un éditeur et une base MariaDB.
+## Par où commencer ?
 
-[![Validation](https://github.com/Bastian-Noel/ALWIS/actions/workflows/check.yml/badge.svg)](https://github.com/Bastian-Noel/ALWIS/actions/workflows/check.yml)
-[![Préversion](https://img.shields.io/badge/statut-pr%C3%A9version-9a6700)](https://github.com/Bastian-Noel/ALWIS/releases)
-
-[Wiki](https://github.com/Bastian-Noel/ALWIS/wiki) · [Premiers pas](https://github.com/Bastian-Noel/ALWIS/wiki/Premiers-pas) · [Guide illustré](https://github.com/Bastian-Noel/ALWIS/wiki/Premiers-pas) · [Exemple Campus](https://github.com/Bastian-Noel/ALWIS/wiki/Campus) · [Image Docker](https://github.com/Bastian-Noel/ALWIS/wiki/Serveur-Docker)
-
-</div>
-
-![ALWIS : éditeur de code et aperçu réel du Campus des Tilleuls, prêts à tester dans le navigateur.](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/apps/studio/social-card.png)
-
-## Démarrer
-
-1. Téléchargez le **paquet applicatif ZIP** depuis les [versions publiées](https://github.com/Bastian-Noel/ALWIS/releases).
-2. Décompressez-le, puis ouvrez un terminal dans ce dossier.
-3. Avec [Node.js 20 ou plus récent](https://nodejs.org/fr) installé, lancez :
-
-   ```sh
-   node serve.mjs
-   ```
-
-4. Ouvrez **http://127.0.0.1:8080**.
-5. Nommez votre projet, choisissez **Exemple scolaire**, puis créez-le.
-
-> [!TIP]
-> Aucune installation de PHP ou de MariaDB n’est nécessaire.
-> Le [guide illustré](https://github.com/Bastian-Noel/ALWIS/wiki/Premiers-pas) vous accompagne ensuite.
-
-Pour héberger ALWIS sur votre propre serveur, choisissez la [distribution Docker](https://github.com/Bastian-Noel/ALWIS/wiki/Serveur-Docker). Elle est publiée après le build statique et a une page de configuration protégée.
-
-## Où aller ?
-
-| Vous voulez… | Ouvrez… |
+| Votre objectif | Guide |
 |---|---|
-| Écrire une page et voir le résultat | **Code → Aperçu** |
-| Lire ou modifier une table | **Données** |
-| Voir les liens entre les tables | **Schéma** |
-| Tester avec plusieurs visiteurs | **Sessions** |
-| Comprendre une erreur | **Serveur** |
+| Installer ALWIS et lancer le studio en local | [Guide d’installation](https://github.com/Bastian-Noel/ALWIS/wiki/Installation) |
+| Créer un premier projet et découvrir les outils | [Premiers pas illustrés](https://github.com/Bastian-Noel/ALWIS/wiki/Premiers-pas) |
+| Écrire du code, utiliser les raccourcis et sauvegarder | [Éditeur et sauvegardes](https://github.com/Bastian-Noel/ALWIS/wiki/Editeur-et-sauvegardes) |
+| Explorer un site déjà rempli avec plusieurs visiteurs | [Exemple Campus](https://github.com/Bastian-Noel/ALWIS/wiki/Campus) |
 
-## Garder votre travail
+## Choisir comment utiliser ALWIS
 
-**Enregistrer** conserve votre travail dans ce navigateur.
-**Exporter ZIP** crée une copie à garder sur votre ordinateur.
+- **Dans le navigateur :** téléchargez le paquet statique depuis les [versions publiées](https://github.com/Bastian-Noel/ALWIS/releases) et lancez-le selon le [guide d’installation](https://github.com/Bastian-Noel/ALWIS/wiki/Installation).
+- **Sur votre propre serveur :** consultez le [guide de l’édition Docker](https://github.com/Bastian-Noel/ALWIS/wiki/Serveur-Docker). Cette édition sert l’interface ; les projets restent dans le navigateur.
 
-> [!IMPORTANT]
-> Effacer les données du navigateur peut effacer vos projets. Gardez un ZIP des projets importants.
+> **À retenir :** les projets sont enregistrés dans le navigateur. Exportez un ZIP pour garder une copie ou déplacer votre travail.
 
-## Pour continuer
+## Besoin d’un autre guide ?
 
-- [Écrire du code, sauvegarder et ouvrir un dossier du PC](https://github.com/Bastian-Noel/ALWIS/wiki/Editeur-et-sauvegardes)
-- [Essayer le Campus avec plusieurs visiteurs](https://github.com/Bastian-Noel/ALWIS/wiki/Campus)
-- [Navigateurs et limites](https://github.com/Bastian-Noel/ALWIS/wiki/Compatibilite)
-- [Installer les sources et contribuer](https://github.com/Bastian-Noel/ALWIS/wiki/Contribuer)
-
-<details>
-<summary><strong>Documentation technique et licences</strong></summary>
-
-[Architecture](https://github.com/Bastian-Noel/ALWIS/wiki/Architecture) · [Performance](https://github.com/Bastian-Noel/ALWIS/wiki/Performance) · [Hébergement](https://github.com/Bastian-Noel/ALWIS/wiki/Publication)
-
-ALWIS utilise notamment PHP, MariaDB, CodeMirror, PHPantom, SuperHTML, TypeScript, SWC et Emmet.
-Les notices se trouvent dans `provenance/` et dans le fichier `THIRD-PARTY.txt` du paquet.
-Aucune licence globale n’a été choisie pour le projet.
-
-</details>
+[Navigateurs et limites](https://github.com/Bastian-Noel/ALWIS/wiki/Compatibilite) · [Architecture](https://github.com/Bastian-Noel/ALWIS/wiki/Architecture) · [Performance et mémoire](https://github.com/Bastian-Noel/ALWIS/wiki/Performance) · [Contribuer au projet](https://github.com/Bastian-Noel/ALWIS/wiki/Contribuer) · [Signaler un problème](https://github.com/Bastian-Noel/ALWIS/issues)

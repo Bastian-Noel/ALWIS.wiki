@@ -115,9 +115,9 @@ Instruction utilisateur : terminer d'abord PHP pour les projets simples et conso
 
 Premier lot PHP : filter, ctype, tokenizer, fileinfo, mbstring et iconv, avec preuves de validation, Unicode, types MIME et encodages. Le sous-module mbregex dépend d'Oniguruma et n'est pas promis par l'activation de mbstring sans cette dépendance.
 
-**Surface procédurale complétée :** [106 fonctions enregistrées avec politiques explicites et limites](https://github.com/Bastian-Noel/ALWIS/blob/84bc4c08bd82c17f77dd115508408361e6c602b6/engine/fusion/MYSQLI-106-RECEIPT.md).
+**Surface procédurale complétée :** [106 fonctions enregistrées avec politiques explicites et limites](https://github.com/Bastian-Noel/ALWIS/blob/e15c0d9f7f88515b2b3f8ab6cd95109284f8dad6/engine/fusion/MYSQLI-106-RECEIPT.md).
 
-**Premier lot livré :** ces six extensions, types numériques PDO avec stringify et conservation des valeurs exactes, savepoints MySQLi procéduraux/objet. Preuves et limites : [PHP essentiel](https://github.com/Bastian-Noel/ALWIS/blob/84bc4c08bd82c17f77dd115508408361e6c602b6/engine/fusion/PHP-ESSENTIALS-RECEIPT.md). Les lignes suivantes restent le travail à poursuivre ; ce lot ne clôt pas toute la phase 1.
+**Premier lot livré :** ces six extensions, types numériques PDO avec stringify et conservation des valeurs exactes, savepoints MySQLi procéduraux/objet. Preuves et limites : [PHP essentiel](https://github.com/Bastian-Noel/ALWIS/blob/e15c0d9f7f88515b2b3f8ab6cd95109284f8dad6/engine/fusion/PHP-ESSENTIALS-RECEIPT.md). Les lignes suivantes restent le travail à poursuivre ; ce lot ne clôt pas toute la phase 1.
 
 Compléter ensuite les besoins de fichiers et documents (zlib/ZIP, DOM/XML/SimpleXML) avec dépendances épinglées. Décider des ajouts crypto/images selon les projets de référence. Conserver les sources, recettes et témoins précédents ; mesurer le coût des extensions avant de définir d'autres profils.
 
@@ -127,7 +127,7 @@ Sortie : petits projets PHP CRUD/authentification/upload importés sans réécri
 
 ## 2. Vrai éditeur de site
 
-**Lot livré :** CodeMirror, arborescence et opérations de fichiers, recherche/remplacement, services PHP/HTML/SWC, déclarations jQuery internes, cycle de vie et protections des écritures. [Fonctions et limites actuelles](https://github.com/Bastian-Noel/ALWIS/blob/84bc4c08bd82c17f77dd115508408361e6c602b6/apps/studio/editor/README.md).
+**Lot livré :** CodeMirror, arborescence et opérations de fichiers, recherche/remplacement, services PHP/HTML/SWC, déclarations jQuery internes, cycle de vie et protections des écritures. [Fonctions et limites actuelles](https://github.com/Bastian-Noel/ALWIS/blob/e15c0d9f7f88515b2b3f8ab6cd95109284f8dad6/apps/studio/editor/README.md).
 
 Approfondir les diagnostics PHP sémantiques, le contexte Composer, les diagnostics des documents mixtes, les opérations sur dossiers et l’endurance des services ; compléter les vérifications lecteurs d’écran et Safari.
 
@@ -152,4 +152,4 @@ La grille distingue les valeurs exactes ; les binaires s’affichent en hexadéc
 
 Les anciens ZIP applicatifs publiés avant ALWIS gardent leur interface d’origine. Les captures actuelles sont celles du code source ALWIS ; elles ne modifient pas rétroactivement ces versions.
 
-[Consolidation PDO/MySQLi et cycle des projets](https://github.com/Bastian-Noel/ALWIS/blob/84bc4c08bd82c17f77dd115508408361e6c602b6/packages/php-native/stability.md) : défaut reproduit de réservation des buffers, contrôles de transactions et curseurs, ouverture concurrente et optimisation du montage de la console SQL.
+[Consolidation PDO/MySQLi et cycle des projets](https://github.com/Bastian-Noel/ALWIS/blob/e15c0d9f7f88515b2b3f8ab6cd95109284f8dad6/packages/php-native/stability.md) : défaut reproduit de réservation des buffers, contrôles de transactions et curseurs, ouverture concurrente et optimisation du montage de la console SQL.
