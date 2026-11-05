@@ -8,13 +8,13 @@ La version serveur de cette première étape contient l’application web et une
 
 ## Télécharger et installer le conteneur
 
-Les images publiées apparaissent dans [GitHub Packages](https://github.com/Bastian-Noel/ALWIS/pkgs/container/alwis-server). La première publication cible Linux `amd64`. Si `docker pull` signale un accès refusé, ouvrez **Package settings → Change visibility → Public** dans GitHub Packages, ou connectez Docker avec un compte disposant de `read:packages`. Choisissez un tag de release précis, puis suivez [le guide Docker serveur](https://github.com/Bastian-Noel/ALWIS/blob/8d75d2b8eae68b7ffede236246ce9ed4c8217990/server/README.md). Exemple :
+Les images publiées apparaissent dans [GitHub Packages](https://github.com/Bastian-Noel/ALWIS/pkgs/container/alwis-server). La première publication cible Linux `amd64`. Si `docker pull` signale un accès refusé, ouvrez **Package settings → Change visibility → Public** dans GitHub Packages, ou connectez Docker avec un compte disposant de `read:packages`. Choisissez un tag de release précis, puis suivez [le guide Docker serveur](https://github.com/Bastian-Noel/ALWIS/blob/84bc4c08bd82c17f77dd115508408361e6c602b6/server/README.md). Exemple :
 
 ```sh
 docker pull ghcr.io/bastian-noel/alwis-server:0.3.0-preview.17
 ```
 
-Le fichier [`server/compose.yaml`](https://github.com/Bastian-Noel/ALWIS/blob/8d75d2b8eae68b7ffede236246ce9ed4c8217990/server/compose.yaml) limite le service à 640 Mio, n’expose le port qu’à localhost et conserve la configuration dans un volume nommé. La page `/admin/server` permet à l’administrateur de définir l’adresse publique, les origines autorisées, le mode maintenance et le niveau de journal. Le secret d’administration est un fichier Docker monté ; il n’est pas stocké dans l’image ni dans Git.
+Le fichier [`server/compose.yaml`](https://github.com/Bastian-Noel/ALWIS/blob/84bc4c08bd82c17f77dd115508408361e6c602b6/server/compose.yaml) limite le service à 640 Mio, n’expose le port qu’à localhost et conserve la configuration dans un volume nommé. La page `/admin/server` permet à l’administrateur de définir l’adresse publique, les origines autorisées, le mode maintenance et le niveau de journal. Le secret d’administration est un fichier Docker monté ; il n’est pas stocké dans l’image ni dans Git.
 
 Le proxy HTTPS doit préserver les en-têtes COOP/COEP utilisés par WASM. Configurez le proxy et son certificat avant d’ouvrir le service sur Internet. Gardez le port de l’application lié à `127.0.0.1`.
 
@@ -27,6 +27,6 @@ Les deux images portent la même version et révision. Le ZIP statique reste dis
 
 ## Partage collaboratif
 
-La page d’administration et le conteneur sont la base de la distribution serveur ; ils n’activent pas encore le partage collaboratif live de fichiers, SQL et schéma. La spécification [Collaboration P2P et Docker](https://github.com/Bastian-Noel/ALWIS/wiki/Collaboration-P2P) décrit le serveur Node/Yjs, SQLite, les invitations, les permissions, le transfert WebRTC et les limites de ressources. Elle distingue cette configuration d’instance des fonctions collaboratives à réaliser. Redis n’est pas utilisé : le choix validé est SQLite sans service de base supplémentaire. Le secret d’administration monté doit être lisible par l’UID conteneur `10001` avec le mode `0400`, conformément au [guide d’installation](https://github.com/Bastian-Noel/ALWIS/blob/8d75d2b8eae68b7ffede236246ce9ed4c8217990/server/README.md).
+La page d’administration et le conteneur sont la base de la distribution serveur ; ils n’activent pas encore le partage collaboratif live de fichiers, SQL et schéma. La spécification [Collaboration P2P et Docker](https://github.com/Bastian-Noel/ALWIS/wiki/Collaboration-P2P) décrit le serveur Node/Yjs, SQLite, les invitations, les permissions, le transfert WebRTC et les limites de ressources. Elle distingue cette configuration d’instance des fonctions collaboratives à réaliser. Redis n’est pas utilisé : le choix validé est SQLite sans service de base supplémentaire. Le secret d’administration monté doit être lisible par l’UID conteneur `10001` avec le mode `0400`, conformément au [guide d’installation](https://github.com/Bastian-Noel/ALWIS/blob/84bc4c08bd82c17f77dd115508408361e6c602b6/server/README.md).
 
 Ne présentez pas encore cette image comme un serveur PHP partagé ou comme une collaboration à six personnes. Le serveur web distribue l’interface ; PHP et MariaDB continuent à s’exécuter dans le navigateur. La suite collaborative nécessite son intégration et sa validation séparées.
