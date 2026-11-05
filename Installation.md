@@ -15,10 +15,7 @@ Tout dans le navigateur, avec un éditeur et une base MariaDB.
 
 </div>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-code-dark.png">
-  <img src="https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-code-light.png" alt="Code PHP à gauche et aperçu du site Campus à droite dans ALWIS.">
-</picture>
+![ALWIS : éditeur de code et aperçu réel du Campus des Tilleuls, prêts à tester dans le navigateur.](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/apps/studio/social-card.png)
 
 ## Démarrer
 

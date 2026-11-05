@@ -1,5 +1,5 @@
 {
-  "source_revision": "8841b1ac821c76c07943cb10ab3d846b67f6db21",
+  "source_revision": "3aa5250ef32f1e7e270b7744b079dc6741f64683",
   "files": [
     "Architecture.md",
     "Campus.md",
@@ -16,6 +16,7 @@
     "Publication.md",
     "_Footer.md",
     "_Sidebar.md",
+    "assets/apps/studio/social-card.png",
     "assets/docs/images/alwis-code-dark.png",
     "assets/docs/images/alwis-code-light.png",
     "assets/docs/images/alwis-data-light.png",
