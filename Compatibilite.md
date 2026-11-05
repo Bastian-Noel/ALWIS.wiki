@@ -41,14 +41,14 @@ ALWIS est une **préversion**, conçue pour apprendre, faire des exercices et te
 
 La RAM dépend du navigateur, du projet et des outils ouverts. La mémoire affichée pour le moteur n’est pas toute la mémoire du navigateur.
 
-[Lire les mesures de performance →](https://github.com/Bastian-Noel/ALWIS/wiki/Performance)
+[Comprendre les mesures en quelques graphiques →](https://github.com/Bastian-Noel/ALWIS/wiki/Performance)
 
 <details>
 <summary>Références techniques et preuves</summary>
 
-- [Extensions PHP et tests](https://github.com/Bastian-Noel/ALWIS/blob/e02b17f627657331333c8abed643c387a2eb4f86/engine/fusion/PHP-ESSENTIALS-RECEIPT.md)
-- [Fonctions MySQLi et limites](https://github.com/Bastian-Noel/ALWIS/blob/e02b17f627657331333c8abed643c387a2eb4f86/engine/fusion/MYSQLI-106-RECEIPT.md)
-- [Fonctionnement de l’éditeur](https://github.com/Bastian-Noel/ALWIS/blob/e02b17f627657331333c8abed643c387a2eb4f86/apps/studio/editor/README.md)
+- [Extensions PHP et tests](https://github.com/Bastian-Noel/ALWIS/blob/94bb30cba1f3374f8b25c3356ff70a2292f832e7/engine/fusion/PHP-ESSENTIALS-RECEIPT.md)
+- [Fonctions MySQLi et limites](https://github.com/Bastian-Noel/ALWIS/blob/94bb30cba1f3374f8b25c3356ff70a2292f832e7/engine/fusion/MYSQLI-106-RECEIPT.md)
+- [Fonctionnement de l’éditeur](https://github.com/Bastian-Noel/ALWIS/blob/94bb30cba1f3374f8b25c3356ff70a2292f832e7/apps/studio/editor/README.md)
 - [Notes historiques de compatibilité](https://github.com/Bastian-Noel/ALWIS/wiki/Notes-compatibilite)
 - [Notes techniques historiques du studio](https://github.com/Bastian-Noel/ALWIS/wiki/Notes-studio)
 

@@ -1,25 +1,38 @@
-**[ALWIS — Documentation](https://github.com/Bastian-Noel/ALWIS/wiki/Home)**
+**[Accueil ALWIS](https://github.com/Bastian-Noel/ALWIS/wiki/Home)**
 
-**Utiliser ALWIS**
+**Commencer**
 
 - [Installer ALWIS](https://github.com/Bastian-Noel/ALWIS/wiki/Installation)
 - [Premiers pas](https://github.com/Bastian-Noel/ALWIS/wiki/Premiers-pas)
+
+**Créer et travailler**
+
+- [Créer, importer et sauvegarder](https://github.com/Bastian-Noel/ALWIS/wiki/Projets-ZIP-et-dossiers)
 - [Code, clavier et sauvegardes](https://github.com/Bastian-Noel/ALWIS/wiki/Editeur-et-sauvegardes)
+- [Bases, SQL et relations](https://github.com/Bastian-Noel/ALWIS/wiki/Bases-SQL-et-relations)
 - [Explorer le Campus](https://github.com/Bastian-Noel/ALWIS/wiki/Campus)
+
+**Sauvegarder et dépanner**
+
+- [Stockage et limites](https://github.com/Bastian-Noel/ALWIS/wiki/Stockage-et-limites)
 - [Compatibilité et limites](https://github.com/Bastian-Noel/ALWIS/wiki/Compatibilite)
 
-**Développer et héberger**
+**Mémoire et performances**
+
+- [Mémoire et performances en bref](https://github.com/Bastian-Noel/ALWIS/wiki/Performance)
+
+**Héberger et publier**
+
+- [Déployer l’édition serveur](https://github.com/Bastian-Noel/ALWIS/wiki/Serveur-Docker)
+- [Hébergement et publication](https://github.com/Bastian-Noel/ALWIS/wiki/Publication)
+
+<details>
+<summary>Développement et documentation technique</summary>
 
 - [Développer ALWIS](https://github.com/Bastian-Noel/ALWIS/wiki/Contribuer)
 - [Architecture](https://github.com/Bastian-Noel/ALWIS/wiki/Architecture)
-- [Performance et mémoire](https://github.com/Bastian-Noel/ALWIS/wiki/Performance)
-- [Hébergement et publication](https://github.com/Bastian-Noel/ALWIS/wiki/Publication)
-- [Déployer l’édition serveur](https://github.com/Bastian-Noel/ALWIS/wiki/Serveur-Docker)
+- [Rapport mémoire complet](https://github.com/Bastian-Noel/ALWIS/wiki/Mesures-memoire-detaillees)
 - [Collaboration en direct](https://github.com/Bastian-Noel/ALWIS/wiki/Collaboration-P2P)
-
-<details>
-<summary>Archives techniques</summary>
-
 - [Publication du wiki](https://github.com/Bastian-Noel/ALWIS/wiki/Publication-du-wiki)
 - [Notes historiques du studio](https://github.com/Bastian-Noel/ALWIS/wiki/Notes-studio)
 - [Notes historiques de compatibilité](https://github.com/Bastian-Noel/ALWIS/wiki/Notes-compatibilite)

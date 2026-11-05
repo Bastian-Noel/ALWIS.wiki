@@ -2,11 +2,15 @@
 
 # Essayer le Campus des Tilleuls
 
+[Accueil Wiki](https://github.com/Bastian-Noel/ALWIS/wiki) · [Créer ou importer un projet](https://github.com/Bastian-Noel/ALWIS/wiki/Projets-ZIP-et-dossiers) · [SQL et relations](https://github.com/Bastian-Noel/ALWIS/wiki/Bases-SQL-et-relations)
+
 [← Guide illustré](https://github.com/Bastian-Noel/ALWIS/wiki/Premiers-pas)
 
 Le nouvel exemple contient **14 tables, 18 clés étrangères, 31 fichiers et quatre sessions**. Chaque table sert à un parcours du site. Les anciens projets restent intacts : créez un **nouveau projet → Exemple scolaire** pour l’essayer.
 
 ## Un Campus à plusieurs visiteurs
+
+![Les sessions Administration, Professeur, Élève et Parent sont ouvertes depuis l’atelier.](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-sessions.png)
 
 | Session | Profil initial |
 |---|---|
@@ -18,6 +22,8 @@ Le nouvel exemple contient **14 tables, 18 clés étrangères, 31 fichiers et qu
 Les fenêtres d’une même session partagent leurs cookies ; les sessions différentes gardent leur identité. Les six profils sont librement sélectionnables pour expérimenter : il ne s’agit pas d’une authentification de production.
 
 ## Parcours à essayer
+
+![Le schéma du Campus montre les tables et leurs relations.](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-schema-light.png)
 
 - **Le Campus** : ajoutez une note au carnet commun et retrouvez-la depuis une autre session.
 - **Élèves** : recherchez un prénom avec le filtre JavaScript. Les responsables facultatifs montrent la différence entre une valeur et `NULL`.
@@ -43,4 +49,4 @@ Les fenêtres d’une même session partagent leurs cookies ; les sessions diff�
 
 L’installation conserve les modifications lors des visites suivantes. Cliquez sur **Enregistrer**, puis **Exporter ZIP** pour une sauvegarde externe des fichiers et bases.
 
-Les sources lisibles de l’exemple sont dans [`fixtures/campus`](https://github.com/Bastian-Noel/ALWIS/tree/e02b17f627657331333c8abed643c387a2eb4f86/fixtures/campus). Après modification, `npm run school:build` reconstruit le module distribué ; la CI refuse un module qui ne correspond plus aux sources. Le [scénario navigateur](https://github.com/Bastian-Noel/ALWIS/blob/e02b17f627657331333c8abed643c387a2eb4f86/tests/browser/school-scenario.mjs) contrôle les sessions, PDO/MySQLi, conflits, droits, uploads, médias et reprise.
+Les sources lisibles de l’exemple sont dans [`fixtures/campus`](https://github.com/Bastian-Noel/ALWIS/tree/94bb30cba1f3374f8b25c3356ff70a2292f832e7/fixtures/campus). Après modification, `npm run school:build` reconstruit le module distribué ; la CI refuse un module qui ne correspond plus aux sources. Le [scénario navigateur](https://github.com/Bastian-Noel/ALWIS/blob/94bb30cba1f3374f8b25c3356ff70a2292f832e7/tests/browser/school-scenario.mjs) contrôle les sessions, PDO/MySQLi, conflits, droits, uploads, médias et reprise.

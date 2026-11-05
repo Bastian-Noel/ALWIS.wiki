@@ -1,27 +1,39 @@
 # Bienvenue dans ALWIS
 
-**Écrivez du PHP, testez votre site et explorez vos données — directement dans le navigateur.**
+**Écrivez du code, lancez votre site et travaillez avec vos données dans le navigateur.**
 
-[Ouvrir ALWIS](https://studio.mmi.place/) · [Installer ALWIS](https://github.com/Bastian-Noel/ALWIS/wiki/Installation) · [Voir les versions](https://github.com/Bastian-Noel/ALWIS/releases)
+[Ouvrir le studio](https://studio.mmi.place/) · [Installer ALWIS](https://github.com/Bastian-Noel/ALWIS/wiki/Installation) · [Télécharger une version](https://github.com/Bastian-Noel/ALWIS/releases)
 
-![L’atelier ALWIS avec la création de projet, l’import ZIP et l’ouverture d’un dossier.](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-start.png)
+| Créer ou importer un projet | Écrire et prévisualiser | Explorer SQL et les tables | Tester plusieurs visiteurs |
+|---|---|---|---|
+| ![Accueil : projet, ZIP ou dossier local.](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-start.png) | ![Éditeur de code et aperçu du site.](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-code-light.png) | ![Base, tables et grille de données.](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-data-light.png) | ![Sessions de démonstration du Campus.](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-sessions.png) |
+| [Projets, ZIP et dossiers PC](https://github.com/Bastian-Noel/ALWIS/wiki/Projets-ZIP-et-dossiers) | [Code, formatage et complétion](https://github.com/Bastian-Noel/ALWIS/wiki/Editeur-et-sauvegardes) | [Bases, requêtes SQL et relations](https://github.com/Bastian-Noel/ALWIS/wiki/Bases-SQL-et-relations) | [Exemple Campus](https://github.com/Bastian-Noel/ALWIS/wiki/Campus) |
 
-## Par où commencer ?
+## Trouver rapidement un guide
 
-| Votre objectif | Guide |
+| Vous voulez… | Ouvrez… |
 |---|---|
-| Installer ALWIS et lancer le studio en local | [Guide d’installation](https://github.com/Bastian-Noel/ALWIS/wiki/Installation) |
-| Créer un premier projet et découvrir les outils | [Premiers pas illustrés](https://github.com/Bastian-Noel/ALWIS/wiki/Premiers-pas) |
-| Écrire du code, utiliser les raccourcis et sauvegarder | [Éditeur et sauvegardes](https://github.com/Bastian-Noel/ALWIS/wiki/Editeur-et-sauvegardes) |
-| Explorer un site déjà rempli avec plusieurs visiteurs | [Exemple Campus](https://github.com/Bastian-Noel/ALWIS/wiki/Campus) |
+| Découvrir l’interface en quelques étapes | [Premiers pas illustrés](https://github.com/Bastian-Noel/ALWIS/wiki/Premiers-pas) |
+| Relier des clés et visualiser le schéma | [Guide SQL et relations](https://github.com/Bastian-Noel/ALWIS/wiki/Bases-SQL-et-relations) · [Capture du schéma](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-schema-light.png) |
+| Enregistrer dans le navigateur ou exporter en ZIP | [Sauvegarder et transporter un projet](https://github.com/Bastian-Noel/ALWIS/wiki/Projets-ZIP-et-dossiers) |
+| Déployer l’interface sur son propre serveur | [Installer l’image Docker](https://github.com/Bastian-Noel/ALWIS/wiki/Serveur-Docker) |
+| Comprendre les mesures mémoire | [Vue graphique](https://github.com/Bastian-Noel/ALWIS/wiki/Performance) · [Rapport complet](https://github.com/Bastian-Noel/ALWIS/wiki/Mesures-memoire-detaillees) |
 
-## Choisir comment utiliser ALWIS
+## Le fonctionnement en un coup d’œil
 
-- **Dans le navigateur :** téléchargez le paquet statique depuis les [versions publiées](https://github.com/Bastian-Noel/ALWIS/releases) et lancez-le selon le [guide d’installation](https://github.com/Bastian-Noel/ALWIS/wiki/Installation).
-- **Sur votre propre serveur :** consultez le [guide de l’édition Docker](https://github.com/Bastian-Noel/ALWIS/wiki/Serveur-Docker). Cette édition sert l’interface ; les projets restent dans le navigateur.
+```mermaid
+flowchart LR
+  P[Projet dans le navigateur] --> C[Éditeur]
+  C --> A[Aperçu du site]
+  A --> PHP[PHP WebAssembly]
+  PHP -->|si le projet utilise SQL| DB[MariaDB WebAssembly]
+  DB --> O[Données · SQL · Schéma]
+  P --> S[Sauvegarde navigateur]
+  S --> Z[Export ZIP]
+```
 
-> **À retenir :** les projets sont enregistrés dans le navigateur. Exportez un ZIP pour garder une copie ou déplacer votre travail.
+**Les projets restent dans le navigateur.** Le conteneur Docker sert l’interface ; il n’héberge pas les projets ni le moteur SQL.
 
-## Besoin d’un autre guide ?
+## Aide et guides avancés
 
-[Navigateurs et limites](https://github.com/Bastian-Noel/ALWIS/wiki/Compatibilite) · [Architecture](https://github.com/Bastian-Noel/ALWIS/wiki/Architecture) · [Performance et mémoire](https://github.com/Bastian-Noel/ALWIS/wiki/Performance) · [Contribuer au projet](https://github.com/Bastian-Noel/ALWIS/wiki/Contribuer) · [Signaler un problème](https://github.com/Bastian-Noel/ALWIS/issues)
+[Compatibilité](https://github.com/Bastian-Noel/ALWIS/wiki/Compatibilite) · [Mémoire en bref](https://github.com/Bastian-Noel/ALWIS/wiki/Performance) · [Architecture](https://github.com/Bastian-Noel/ALWIS/wiki/Architecture) · [Signaler un problème](https://github.com/Bastian-Noel/ALWIS/issues)

@@ -2,7 +2,7 @@
 
 # Vos premiers pas avec ALWIS
 
-[← Accueil](https://github.com/Bastian-Noel/ALWIS/wiki/Installation) · [Éditeur et sauvegardes](https://github.com/Bastian-Noel/ALWIS/wiki/Editeur-et-sauvegardes) · [Exemple Campus](https://github.com/Bastian-Noel/ALWIS/wiki/Campus) · [Stockage et gros projets](https://github.com/Bastian-Noel/ALWIS/blob/e02b17f627657331333c8abed643c387a2eb4f86/docs/storage-opfs.md) · [Déploiement serveur](https://github.com/Bastian-Noel/ALWIS/wiki/Serveur-Docker)
+[Accueil Wiki](https://github.com/Bastian-Noel/ALWIS/wiki) · [Projets et ZIP](https://github.com/Bastian-Noel/ALWIS/wiki/Projets-ZIP-et-dossiers) · [Code](https://github.com/Bastian-Noel/ALWIS/wiki/Editeur-et-sauvegardes) · [SQL et relations](https://github.com/Bastian-Noel/ALWIS/wiki/Bases-SQL-et-relations) · [Campus](https://github.com/Bastian-Noel/ALWIS/wiki/Campus)
 
 ## 1. Créer un projet
 
@@ -44,7 +44,10 @@
 2. Dépliez la base **school**, puis cliquez sur **students**.
 3. Double-cliquez sur une cellule modifiable pour changer sa valeur.
 
-![Données : tables de la base school à gauche et lignes de students à droite.](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-data-light.png)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-data-dark.png">
+  <img src="https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-data-light.png" alt="Tables de la base school à gauche et lignes de students dans la grille.">
+</picture>
 
 | Onglet | Pour faire quoi ? |
 |---|---|
@@ -63,6 +66,11 @@ Ouvrez **Schéma** : chaque bloc est une table, chaque trait représente un lien
 - **Ajouter une colonne dans Données…** ouvre le formulaire complet.
 
 **Exemple :** une note appartient à un élève. Le lien relie la table des notes à celle des élèves.
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-schema-dark.png">
+  <img src="https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-schema-light.png" alt="Tables du Campus reliées par leurs clés dans l’outil Schéma.">
+</picture>
 
 ## 5. Essayer plusieurs visiteurs
 
@@ -95,4 +103,4 @@ Sur petit écran, retrouvez le ZIP dans le menu du projet, en haut.
 | Serveur affiche un nombre d’erreurs | Consultez le journal : le compteur revient à zéro, l’historique reste |
 | Un fichier a changé ailleurs | Gardez une copie du brouillon avant de recharger |
 
-[Limites connues](https://github.com/Bastian-Noel/ALWIS/wiki/Compatibilite) · [Dossier du PC et ZIP](https://github.com/Bastian-Noel/ALWIS/wiki/Editeur-et-sauvegardes#ouvrir-un-dossier-du-pc) · [Documentation technique](https://github.com/Bastian-Noel/ALWIS/wiki/Contribuer)
+[Limites connues](https://github.com/Bastian-Noel/ALWIS/wiki/Compatibilite) · [Dossier du PC et ZIP](https://github.com/Bastian-Noel/ALWIS/wiki/Projets-ZIP-et-dossiers) · [Guide SQL détaillé](https://github.com/Bastian-Noel/ALWIS/wiki/Bases-SQL-et-relations)

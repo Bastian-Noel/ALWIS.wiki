@@ -1,7 +1,8 @@
 {
-  "source_revision": "e02b17f627657331333c8abed643c387a2eb4f86",
+  "source_revision": "94bb30cba1f3374f8b25c3356ff70a2292f832e7",
   "files": [
     "Architecture.md",
+    "Bases-SQL-et-relations.md",
     "Campus.md",
     "Collaboration-P2P.md",
     "Compatibilite.md",
@@ -9,21 +10,29 @@
     "Editeur-et-sauvegardes.md",
     "Home.md",
     "Installation.md",
+    "Mesures-memoire-detaillees.md",
     "Notes-compatibilite.md",
     "Notes-studio.md",
     "Performance.md",
     "Premiers-pas.md",
+    "Projets-ZIP-et-dossiers.md",
     "Publication-du-wiki.md",
     "Publication.md",
     "Serveur-Docker.md",
+    "Stockage-et-limites.md",
     "_Footer.md",
     "_Sidebar.md",
     "assets/apps/studio/social-card.png",
     "assets/docs/images/alwis-code-dark.png",
     "assets/docs/images/alwis-code-light.png",
+    "assets/docs/images/alwis-data-dark.png",
     "assets/docs/images/alwis-data-light.png",
+    "assets/docs/images/alwis-schema-dark.png",
+    "assets/docs/images/alwis-schema-light.png",
     "assets/docs/images/alwis-sessions.png",
     "assets/docs/images/alwis-start-dark.png",
-    "assets/docs/images/alwis-start.png"
+    "assets/docs/images/alwis-start.png",
+    "assets/docs/images/memory-module-costs-2026-11-05.png",
+    "assets/docs/images/memory-situations-2026-11-05.png"
   ]
 }
