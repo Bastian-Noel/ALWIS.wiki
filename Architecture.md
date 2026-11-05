@@ -117,7 +117,7 @@ La recréation d'un moteur ne doit **jamais rejouer automatiquement** une requê
 
 ## Preuves et limites
 
-Le démarrage paresseux est implémenté par `pbl_mysql_init_owner()` dans `packages/sql-native/src/pbl_mysql.c`, commun aux pilotes natifs et à la console. Les [preuves natives](https://github.com/Bastian-Noel/ALWIS/blob/b84f2c159bd85df6d706e7af3c3658c5adc09861/engine/fusion/NATIVE-RUNTIME-RECEIPT.md) et les [preuves de sauvegarde/récupération](https://github.com/Bastian-Noel/ALWIS/blob/b84f2c159bd85df6d706e7af3c3658c5adc09861/engine/fusion/STORAGE-RECOVERY-RECEIPT.md) décrivent les scénarios exécutés. L'abort du redémarrage SQL dans la même instance est conservé comme échec expérimental.
+Le démarrage paresseux est implémenté par `pbl_mysql_init_owner()` dans `packages/sql-native/src/pbl_mysql.c`, commun aux pilotes natifs et à la console. Les [preuves natives](https://github.com/Bastian-Noel/ALWIS/blob/52bcad1742db0a825174858c56189db724711167/engine/fusion/NATIVE-RUNTIME-RECEIPT.md) et les [preuves de sauvegarde/récupération](https://github.com/Bastian-Noel/ALWIS/blob/52bcad1742db0a825174858c56189db724711167/engine/fusion/STORAGE-RECOVERY-RECEIPT.md) décrivent les scénarios exécutés. L'abort du redémarrage SQL dans la même instance est conservé comme échec expérimental.
 
 Un mode de préchauffage explicite « PHP + MariaDB dès l'ouverture » pourra appeler le même chemin natif ; il n'existe pas encore de sélecteur de mode dans l'interface. Une reconstruction imposée lors de la première activation n'apporterait ici aucun avantage démontré. Les économies de RAM navigateur restent à mesurer séparément de la capacité WASM et du tas occupé.
 
