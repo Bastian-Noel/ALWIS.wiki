@@ -45,11 +45,11 @@ Ajoutez les parcours concernés :
 | Clavier, focus et maintien d’Alt | `tests/browser/keyboard.mjs` |
 | Accueil, projets récents et import ZIP | `tests/browser/launcher.mjs` |
 
-Les tests navigateur nécessitent Playwright et ses navigateurs. La [CI](https://github.com/Bastian-Noel/ALWIS/blob/3ae205a62773e24b2701e7d0ea838c2c51d30965/.github/workflows/check.yml) décrit leur installation.
+Les tests navigateur nécessitent Playwright et ses navigateurs. La [CI](https://github.com/Bastian-Noel/ALWIS/blob/02648cfd3efc64de020dbe574f12c9be77c0a327/.github/workflows/check.yml) décrit leur installation.
 
 ## Repères
 
-- Suivez les [règles du dépôt](https://github.com/Bastian-Noel/ALWIS/blob/3ae205a62773e24b2701e7d0ea838c2c51d30965/AGENTS.md), notamment le travail sur `main`.
+- Suivez les [règles du dépôt](https://github.com/Bastian-Noel/ALWIS/blob/02648cfd3efc64de020dbe574f12c9be77c0a327/AGENTS.md), notamment le travail sur `main`.
 - Gardez les licences des composants et le `THIRD-PARTY.txt` généré.
 - Ne versionnez pas `build-work/`, `sources/`, `upstream/` ou `node_modules/`.
 - Une validation locale ne prouve pas qu’une version publiée contient la modification.
@@ -57,7 +57,7 @@ Les tests navigateur nécessitent Playwright et ses navigateurs. La [CI](https:/
 <details>
 <summary>Modifier le moteur PHP / MariaDB</summary>
 
-1. Suivez la [recette native](https://github.com/Bastian-Noel/ALWIS/blob/3ae205a62773e24b2701e7d0ea838c2c51d30965/engine/native/build/README.md).
+1. Suivez la [recette native](https://github.com/Bastian-Noel/ALWIS/blob/02648cfd3efc64de020dbe574f12c9be77c0a327/engine/native/build/README.md).
 2. Recompilez et validez le moteur modifié.
 3. Après le commit de ses sources, préparez la distribution :
 
