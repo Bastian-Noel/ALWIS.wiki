@@ -68,7 +68,7 @@ Avant le chargement différé, `statement-cleanup` observait PHP seul à 548,62 
 - Collecte d'un résultat : budget de blocs 16 Mio et 10 000 lignes ; la grille demande 100 lignes par page.
 - `memory_limit` PHP 256M : ce n'est pas une limite couvrant MariaDB, VFS et navigateur.
 
-Les quotas VFS, les copies réseau et le journal ont aussi leurs limites ; voir [RESOURCE-LIMITS.md](https://github.com/Bastian-Noel/ALWIS/blob/5505335e0eee45b40fbd7b62f6626ccc6017162a/packages/runtime/RESOURCE-LIMITS.md).
+Les quotas VFS, les copies réseau et le journal ont aussi leurs limites ; voir [RESOURCE-LIMITS.md](https://github.com/Bastian-Noel/ALWIS/blob/2b585444fea4943165151aba37a9e49aef83009b/packages/runtime/RESOURCE-LIMITS.md).
 
 ## Recommandation
 
@@ -98,7 +98,7 @@ Les nouveaux JSON sont sous `benchmarks/receipts/native-memory/lazy-sql-workers/
 PLAYWRIGHT_BROWSERS_PATH=/workspace/.cache/ms-playwright node benchmarks/native/memory.mjs lazy-sql-workers
 ```
 
-Les protocoles/limites et anciennes séries sont conservés dans [benchmarks/native/README.md](https://github.com/Bastian-Noel/ALWIS/blob/5505335e0eee45b40fbd7b62f6626ccc6017162a/benchmarks/native/README.md). Le test de charge historique à deux clients offre 5 puis 10 requêtes/s par client pendant 10 s par palier. Les 100 puis 200 réponses sont vérifiées ; au palier 10, médiane/p95 HTTP : 14,45/22,85 ms Chromium, 15,44/20,62 ms Firefox. Ce résultat ne démontre pas un plafond de débit, une endurance longue ni le coût de N fenêtres arbitraires.
+Les protocoles/limites et anciennes séries sont conservés dans [benchmarks/native/README.md](https://github.com/Bastian-Noel/ALWIS/blob/2b585444fea4943165151aba37a9e49aef83009b/benchmarks/native/README.md). Le test de charge historique à deux clients offre 5 puis 10 requêtes/s par client pendant 10 s par palier. Les 100 puis 200 réponses sont vérifiées ; au palier 10, médiane/p95 HTTP : 14,45/22,85 ms Chromium, 15,44/20,62 ms Firefox. Ce résultat ne démontre pas un plafond de débit, une endurance longue ni le coût de N fenêtres arbitraires.
 
 
 ## Mémoire et protocole de mesure
