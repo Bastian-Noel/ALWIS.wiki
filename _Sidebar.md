@@ -21,10 +21,10 @@
 
 - [Mémoire et performances en bref](https://github.com/Bastian-Noel/ALWIS/wiki/Performance)
 
-**Héberger et publier**
+**Hébergement et publication**
 
-- [Déployer l’édition serveur](https://github.com/Bastian-Noel/ALWIS/wiki/Serveur-Docker)
-- [Hébergement et publication](https://github.com/Bastian-Noel/ALWIS/wiki/Publication)
+- [Édition serveur : rôle et limites](https://github.com/Bastian-Noel/ALWIS/wiki/Serveur-Docker)
+- [Compose, variables et publication](https://github.com/Bastian-Noel/ALWIS/wiki/Publication)
 
 <details>
 <summary>Développement et documentation technique</summary>

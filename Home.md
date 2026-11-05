@@ -16,7 +16,7 @@
 | Découvrir l’interface en quelques étapes | [Premiers pas illustrés](https://github.com/Bastian-Noel/ALWIS/wiki/Premiers-pas) |
 | Relier des clés et visualiser le schéma | [Guide SQL et relations](https://github.com/Bastian-Noel/ALWIS/wiki/Bases-SQL-et-relations) · [Capture du schéma](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-schema-light.png) |
 | Enregistrer dans le navigateur ou exporter en ZIP | [Sauvegarder et transporter un projet](https://github.com/Bastian-Noel/ALWIS/wiki/Projets-ZIP-et-dossiers) |
-| Déployer l’interface sur son propre serveur | [Installer l’image Docker](https://github.com/Bastian-Noel/ALWIS/wiki/Serveur-Docker) |
+| Héberger l’édition serveur avec Compose | [Configuration, variables et commandes](https://github.com/Bastian-Noel/ALWIS/wiki/Publication) · [Rôle et limites du conteneur](https://github.com/Bastian-Noel/ALWIS/wiki/Serveur-Docker) |
 | Comprendre les mesures mémoire | [Vue graphique](https://github.com/Bastian-Noel/ALWIS/wiki/Performance) · [Rapport complet](https://github.com/Bastian-Noel/ALWIS/wiki/Mesures-memoire-detaillees) |
 
 ## Le fonctionnement en un coup d’œil
