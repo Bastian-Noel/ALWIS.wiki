@@ -46,9 +46,9 @@ La RAM dépend du navigateur, du projet et des outils ouverts. La mémoire affic
 <details>
 <summary>Références techniques et preuves</summary>
 
-- [Extensions PHP et tests](https://github.com/Bastian-Noel/ALWIS/blob/52bcad1742db0a825174858c56189db724711167/engine/fusion/PHP-ESSENTIALS-RECEIPT.md)
-- [Fonctions MySQLi et limites](https://github.com/Bastian-Noel/ALWIS/blob/52bcad1742db0a825174858c56189db724711167/engine/fusion/MYSQLI-106-RECEIPT.md)
-- [Fonctionnement de l’éditeur](https://github.com/Bastian-Noel/ALWIS/blob/52bcad1742db0a825174858c56189db724711167/apps/studio/editor/README.md)
+- [Extensions PHP et tests](https://github.com/Bastian-Noel/ALWIS/blob/0e5029553061d75cfafc6d6278384f671e597c9d/engine/fusion/PHP-ESSENTIALS-RECEIPT.md)
+- [Fonctions MySQLi et limites](https://github.com/Bastian-Noel/ALWIS/blob/0e5029553061d75cfafc6d6278384f671e597c9d/engine/fusion/MYSQLI-106-RECEIPT.md)
+- [Fonctionnement de l’éditeur](https://github.com/Bastian-Noel/ALWIS/blob/0e5029553061d75cfafc6d6278384f671e597c9d/apps/studio/editor/README.md)
 - [Notes historiques de compatibilité](https://github.com/Bastian-Noel/ALWIS/wiki/Notes-compatibilite)
 - [Notes techniques historiques du studio](https://github.com/Bastian-Noel/ALWIS/wiki/Notes-studio)
 

@@ -67,7 +67,7 @@ Pour héberger ALWIS sur votre propre serveur, choisissez la [distribution Docke
 [Architecture](https://github.com/Bastian-Noel/ALWIS/wiki/Architecture) · [Performance](https://github.com/Bastian-Noel/ALWIS/wiki/Performance) · [Hébergement](https://github.com/Bastian-Noel/ALWIS/wiki/Publication)
 
 ALWIS utilise notamment PHP, MariaDB, CodeMirror, PHPantom, SuperHTML, TypeScript, SWC et Emmet.
-Les notices se trouvent dans `provenance/` et dans le fichier `THIRD-PARTY.txt` du paquet.
-Aucune licence globale n’a été choisie pour le projet.
+Les licences et la provenance se vérifient dans [`provenance/`](https://github.com/Bastian-Noel/ALWIS/tree/0e5029553061d75cfafc6d6278384f671e597c9d/provenance), ainsi que dans les notices livrées avec chaque paquet.
+Le [registre des licences](https://github.com/Bastian-Noel/ALWIS/blob/0e5029553061d75cfafc6d6278384f671e597c9d/LICENSE.md), les [notices tierces](https://github.com/Bastian-Noel/ALWIS/blob/0e5029553061d75cfafc6d6278384f671e597c9d/THIRD-PARTY-NOTICES.md), l’[audit](https://github.com/Bastian-Noel/ALWIS/blob/0e5029553061d75cfafc6d6278384f671e597c9d/provenance/licensing-decision.md) et la [cartographie par composant](https://github.com/Bastian-Noel/ALWIS/blob/0e5029553061d75cfafc6d6278384f671e597c9d/provenance/component-license-map.md) détaillent les licences et les limites d’une restriction non commerciale globale.
 
 </details>

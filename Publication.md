@@ -12,7 +12,7 @@ Après la réussite du workflow manuel `Publish FTP - validated studio`, le work
 
 Le Compose recommandé est réduit à l’image, l’URL publique et au mot de passe d’administration. Il utilise `latest` et garde les tags numérotés disponibles dans [GitHub Packages](https://github.com/Bastian-Noel/ALWIS/pkgs/container/alwis-server) pour figer une version. Le port hôte et le dossier de données ont des valeurs par défaut.
 
-Le fichier [`server/compose.yaml`](https://github.com/Bastian-Noel/ALWIS/blob/52bcad1742db0a825174858c56189db724711167/server/compose.yaml) :
+Le fichier [`server/compose.yaml`](https://github.com/Bastian-Noel/ALWIS/blob/0e5029553061d75cfafc6d6278384f671e597c9d/server/compose.yaml) :
 
 ```yaml
 services:
