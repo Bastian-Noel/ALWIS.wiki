@@ -11,7 +11,7 @@ Tout dans le navigateur, avec un éditeur et une base MariaDB.
 [![Validation](https://github.com/Bastian-Noel/ALWIS/actions/workflows/check.yml/badge.svg)](https://github.com/Bastian-Noel/ALWIS/actions/workflows/check.yml)
 [![Préversion](https://img.shields.io/badge/statut-pr%C3%A9version-9a6700)](https://github.com/Bastian-Noel/ALWIS/releases)
 
-[Wiki](https://github.com/Bastian-Noel/ALWIS/wiki) · [Premiers pas](https://github.com/Bastian-Noel/ALWIS/wiki/Premiers-pas) · [Guide illustré](https://github.com/Bastian-Noel/ALWIS/wiki/Premiers-pas) · [Exemple Campus](https://github.com/Bastian-Noel/ALWIS/wiki/Campus) · [Image Docker](https://github.com/Bastian-Noel/ALWIS/wiki/Serveur-Docker)
+[Premiers pas](https://github.com/Bastian-Noel/ALWIS/wiki/Premiers-pas) · [Architecture](https://github.com/Bastian-Noel/ALWIS/wiki/Architecture) · [Collaboration](https://github.com/Bastian-Noel/ALWIS/wiki/Collaboration) · [Exemple Campus](https://github.com/Bastian-Noel/ALWIS/wiki/Campus) · [Wiki](https://github.com/Bastian-Noel/ALWIS/wiki)
 
 </div>
 
@@ -34,7 +34,7 @@ Tout dans le navigateur, avec un éditeur et une base MariaDB.
 > Aucune installation de PHP ou de MariaDB n’est nécessaire.
 > Le [guide illustré](https://github.com/Bastian-Noel/ALWIS/wiki/Premiers-pas) vous accompagne ensuite.
 
-Pour héberger ALWIS sur votre propre serveur, choisissez la [distribution Docker](https://github.com/Bastian-Noel/ALWIS/wiki/Serveur-Docker). Elle est publiée après le build statique et a une page de configuration protégée.
+Pour héberger l’édition serveur, voir [Docker et sa configuration](https://github.com/Bastian-Noel/ALWIS/wiki/Serveur-Docker). **Les nouvelles publications restent bloquées tant que l’audit de licences du runtime n’est pas terminé.** Les anciennes versions disponibles ne doivent pas être prises comme preuve de conformité.
 
 ## Où aller ?
 
@@ -67,7 +67,7 @@ Pour héberger ALWIS sur votre propre serveur, choisissez la [distribution Docke
 [Architecture](https://github.com/Bastian-Noel/ALWIS/wiki/Architecture) · [Performance](https://github.com/Bastian-Noel/ALWIS/wiki/Performance) · [Hébergement](https://github.com/Bastian-Noel/ALWIS/wiki/Publication)
 
 ALWIS utilise notamment PHP, MariaDB, CodeMirror, PHPantom, SuperHTML, TypeScript, SWC et Emmet.
-Les licences et la provenance se vérifient dans [`provenance/`](https://github.com/Bastian-Noel/ALWIS/tree/26dbbec4f8930d1189b75dfd3d9da9c7a5e474d7/provenance), ainsi que dans les notices livrées avec chaque paquet.
-Le [registre des licences](https://github.com/Bastian-Noel/ALWIS/blob/26dbbec4f8930d1189b75dfd3d9da9c7a5e474d7/LICENSE.md), les [notices tierces](https://github.com/Bastian-Noel/ALWIS/blob/26dbbec4f8930d1189b75dfd3d9da9c7a5e474d7/THIRD-PARTY-NOTICES.md), l’[audit](https://github.com/Bastian-Noel/ALWIS/blob/26dbbec4f8930d1189b75dfd3d9da9c7a5e474d7/provenance/licensing-decision.md) et la [cartographie par composant](https://github.com/Bastian-Noel/ALWIS/blob/26dbbec4f8930d1189b75dfd3d9da9c7a5e474d7/provenance/component-license-map.md) détaillent les licences et les limites d’une restriction non commerciale globale.
+Les licences sont distinctes : **PolyForm Noncommercial** pour les contributions web originales indépendantes identifiées, **CC BY-NC-SA** pour la documentation originale, et **GPLv2 / licences tierces** pour les parties natives et les dépendances. La mention obligatoire d’attribution figure dans [NOTICE.md](https://github.com/Bastian-Noel/ALWIS/blob/1cdbd5e4dd967419785964d35aa407aa4eaadf54/NOTICE.md).
+Le [registre des licences](https://github.com/Bastian-Noel/ALWIS/blob/1cdbd5e4dd967419785964d35aa407aa4eaadf54/LICENSE.md), les [notices tierces](https://github.com/Bastian-Noel/ALWIS/blob/1cdbd5e4dd967419785964d35aa407aa4eaadf54/THIRD-PARTY-NOTICES.md), l’[audit](https://github.com/Bastian-Noel/ALWIS/blob/1cdbd5e4dd967419785964d35aa407aa4eaadf54/provenance/licensing-decision.md) et la [cartographie par composant](https://github.com/Bastian-Noel/ALWIS/blob/1cdbd5e4dd967419785964d35aa407aa4eaadf54/provenance/component-license-map.md) détaillent les licences et les limites d’une restriction non commerciale globale.
 
 </details>

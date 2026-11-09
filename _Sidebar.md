@@ -32,10 +32,8 @@
 - [Développer ALWIS](https://github.com/Bastian-Noel/ALWIS/wiki/Contribuer)
 - [Architecture](https://github.com/Bastian-Noel/ALWIS/wiki/Architecture)
 - [Rapport mémoire complet](https://github.com/Bastian-Noel/ALWIS/wiki/Mesures-memoire-detaillees)
-- [Collaboration en direct](https://github.com/Bastian-Noel/ALWIS/wiki/Collaboration-P2P)
+- [Collaboration : fonctionnement et limites](https://github.com/Bastian-Noel/ALWIS/wiki/Collaboration)
 - [Publication du wiki](https://github.com/Bastian-Noel/ALWIS/wiki/Publication-du-wiki)
-- [Notes historiques du studio](https://github.com/Bastian-Noel/ALWIS/wiki/Notes-studio)
-- [Notes historiques de compatibilité](https://github.com/Bastian-Noel/ALWIS/wiki/Notes-compatibilite)
 
 </details>
 
