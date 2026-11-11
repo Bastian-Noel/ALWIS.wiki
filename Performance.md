@@ -4,7 +4,7 @@
 
 **Pour comprendre l’ordre de grandeur**, comparez d’abord des scénarios complets. Les mesures viennent d’un test Windows du 5 novembre 2026 ; ce n’est pas une promesse de consommation sur chaque ordinateur.
 
-[Lire la méthode et toutes les mesures](https://github.com/Bastian-Noel/ALWIS/wiki/Mesures-memoire-detaillees) · [Découvrir le fonctionnement](https://github.com/Bastian-Noel/ALWIS/wiki/Installation)
+[Lire la méthode et toutes les mesures](https://github.com/Bastian-Noel/ALWIS/wiki/Mesures-memoire-detaillees) · [Découvrir le fonctionnement](https://github.com/Bastian-Noel/ALWIS/blob/adec99bd84da83601f82d693ed076cc5241fb8c8/README.md)
 
 ![Mémoire résidente privée mesurée dans quelques scénarios Chromium et Firefox.](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/memory-situations-2026-11-05.png)
 

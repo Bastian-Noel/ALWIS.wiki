@@ -33,6 +33,9 @@
 - [Architecture](https://github.com/Bastian-Noel/ALWIS/wiki/Architecture)
 - [Rapport mémoire complet](https://github.com/Bastian-Noel/ALWIS/wiki/Mesures-memoire-detaillees)
 - [Collaboration : fonctionnement et limites](https://github.com/Bastian-Noel/ALWIS/wiki/Collaboration)
+- [Versions alpha, bêta et RC](https://github.com/Bastian-Noel/ALWIS/wiki/Versions)
+- [Parité et tests PHP / MariaDB](https://github.com/Bastian-Noel/ALWIS/wiki/Parite-PHP)
+- [Migration HTTP multiutilisateur](https://github.com/Bastian-Noel/ALWIS/wiki/Migration-HTTP)
 - [Publication du wiki](https://github.com/Bastian-Noel/ALWIS/wiki/Publication-du-wiki)
 
 </details>

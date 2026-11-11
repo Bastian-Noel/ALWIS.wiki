@@ -1,5 +1,5 @@
 {
-  "source_revision": "1cdbd5e4dd967419785964d35aa407aa4eaadf54",
+  "source_revision": "adec99bd84da83601f82d693ed076cc5241fb8c8",
   "files": [
     "Architecture.md",
     "Bases-SQL-et-relations.md",
@@ -11,6 +11,8 @@
     "Home.md",
     "Installation.md",
     "Mesures-memoire-detaillees.md",
+    "Migration-HTTP.md",
+    "Parite-PHP.md",
     "Performance.md",
     "Premiers-pas.md",
     "Projets-ZIP-et-dossiers.md",
@@ -18,9 +20,9 @@
     "Publication.md",
     "Serveur-Docker.md",
     "Stockage-et-limites.md",
+    "Versions.md",
     "_Footer.md",
     "_Sidebar.md",
-    "assets/apps/studio/social-card.png",
     "assets/docs/images/alwis-code-dark.png",
     "assets/docs/images/alwis-code-light.png",
     "assets/docs/images/alwis-data-dark.png",

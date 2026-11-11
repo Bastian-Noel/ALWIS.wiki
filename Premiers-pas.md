@@ -6,7 +6,7 @@
 
 ## 1. Créer un projet
 
-1. Ouvrez ALWIS. [Besoin de l’installer ?](https://github.com/Bastian-Noel/ALWIS/wiki/Installation#d%C3%A9marrer)
+1. Ouvrez ALWIS. [Besoin de l’installer ?](https://github.com/Bastian-Noel/ALWIS/blob/adec99bd84da83601f82d693ed076cc5241fb8c8/README.md#d%C3%A9marrer)
 2. Saisissez un nom, par exemple `Mon-campus`.
 3. Choisissez **Exemple scolaire**, puis créez le projet.
 
