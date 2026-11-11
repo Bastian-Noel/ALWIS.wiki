@@ -31,4 +31,4 @@ Suivez le [guide Docker](https://github.com/Bastian-Noel/ALWIS/wiki/Serveur-Dock
 
 Un serveur local n’est pas une sauvegarde de vos projets. Ils dépendent du stockage du navigateur et de l’origine utilisée. Enregistrez puis exportez régulièrement un ZIP. Un mode hors ligne ne doit pas être supposé complet sans vérifier les ressources nécessaires à votre projet.
 
-La bêta est publiée avec une exception de licence documentée ; consultez [l’état de publication](https://github.com/Bastian-Noel/ALWIS/blob/af16fc09219dd336f07addcb7d64d9bf286f3a48/provenance/release-licensing-status.json) avant redistribution. [Compatibilité](https://github.com/Bastian-Noel/ALWIS/wiki/Compatibilite) · [Sauvegardes](https://github.com/Bastian-Noel/ALWIS/wiki/Bien-sauvegarder).
+La bêta est publiée avec une exception de licence documentée ; consultez [l’état de publication](https://github.com/Bastian-Noel/ALWIS/blob/02195d7e634ae5117da3a17028c12e777e062ecf/provenance/release-licensing-status.json) avant redistribution. [Compatibilité](https://github.com/Bastian-Noel/ALWIS/wiki/Compatibilite) · [Sauvegardes](https://github.com/Bastian-Noel/ALWIS/wiki/Bien-sauvegarder).
