@@ -2,6 +2,12 @@
 
 # Code, sauvegardes et dossier du PC
 
+Travaillez avec le code et son résultat côte à côte. Choisissez un fichier dans l’arborescence, ouvrez son aperçu puis utilisez les commandes de recherche, de formatage et de navigation selon votre besoin. Les raccourcis détaillés ci-dessous évitent de quitter le clavier.
+
+![L’éditeur du Campus dans le thème sombre.](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-code-dark.png)
+
+Pour comprendre ce qui est durable après **Enregistrer**, consultez aussi [Bien sauvegarder](https://github.com/Bastian-Noel/ALWIS/wiki/Bien-sauvegarder).
+
 [Accueil Wiki](https://github.com/Bastian-Noel/ALWIS/wiki) · [Premiers pas](https://github.com/Bastian-Noel/ALWIS/wiki/Premiers-pas) · [Projet, ZIP et dossier PC](https://github.com/Bastian-Noel/ALWIS/wiki/Projets-ZIP-et-dossiers)
 
 ## Se déplacer au clavier

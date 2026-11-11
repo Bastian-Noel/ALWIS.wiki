@@ -33,4 +33,4 @@ Aucun tag nouveau ne doit être créé avant que le binaire, les vérifications 
 
 ## Notes de version provisoires
 
-La [bêta V1](https://github.com/Bastian-Noel/ALWIS/blob/757093b7c97e72e65bbcc2f6263089d589b69e61/docs/release-notes/2026.11.0-beta.1.md) possède un brouillon de notes de version. Aucun tag, release, binaire ni image ne doit être publié avant la validation des licences et de la parité native.
+La [bêta V1](https://github.com/Bastian-Noel/ALWIS/blob/4a92b17dae2bb5fa81c8317792dc442b4c227b4d/docs/release-notes/2026.11.0-beta.1.md) possède un brouillon de notes de version. Aucun tag, release, binaire ni image ne doit être publié avant la validation des licences et de la parité native.

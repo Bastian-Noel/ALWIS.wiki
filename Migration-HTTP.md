@@ -2,7 +2,9 @@
 
 # Migration : aperçu HTTP invité sans miroir DOM
 
-[Roadmap](https://github.com/Bastian-Noel/ALWIS/issues/1) · [Collaboration actuelle](https://github.com/Bastian-Noel/ALWIS/wiki/Collaboration) · [Parité PHP](https://github.com/Bastian-Noel/ALWIS/wiki/Parite-PHP)
+> **Plan et journal historiques.** Les états intermédiaires ci-dessous ne décrivent pas tous la bêta publiée. Pour le fonctionnement actuel, consultez [Collaboration](https://github.com/Bastian-Noel/ALWIS/wiki/Collaboration), [le trajet HTTP](https://github.com/Bastian-Noel/ALWIS/wiki/Requetes-HTTP) et [les validations](https://github.com/Bastian-Noel/ALWIS/wiki/Parite-PHP).
+
+[Parcours du wiki](https://github.com/Bastian-Noel/ALWIS/wiki/Home) · [Collaboration actuelle](https://github.com/Bastian-Noel/ALWIS/wiki/Collaboration) · [Parité PHP](https://github.com/Bastian-Noel/ALWIS/wiki/Parite-PHP)
 
 ## Objectif
 

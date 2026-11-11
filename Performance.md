@@ -2,9 +2,19 @@
 
 # Mémoire et performances, en bref
 
+## D’abord, distinguer les mesures
+
+![La taille sur disque, le tas WASM et la mémoire du navigateur ne mesurent pas la même chose.](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/figures/memoire.png)
+
+[Schéma SVG](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/figures/memoire.svg)
+
+Le build natif actuel démarre avec 256 Mio de mémoire linéaire et un plafond de 512 Mio. Ce plafond ne comprend pas toute la RAM du navigateur. Les graphiques ci-dessous proviennent d’une **campagne historique du 5 novembre**, antérieure à la reconstruction indépendante publiée : ils expliquent une méthode et des ordres de grandeur, sans constituer un nouveau benchmark de la bêta.
+
+## Mesures historiques conservées
+
 **Pour comprendre l’ordre de grandeur**, comparez d’abord des scénarios complets. Les mesures viennent d’un test Windows du 5 novembre 2026 ; ce n’est pas une promesse de consommation sur chaque ordinateur.
 
-[Lire la méthode et toutes les mesures](https://github.com/Bastian-Noel/ALWIS/wiki/Mesures-memoire-detaillees) · [Découvrir le fonctionnement](https://github.com/Bastian-Noel/ALWIS/blob/757093b7c97e72e65bbcc2f6263089d589b69e61/README.md)
+[Lire la méthode et toutes les mesures](https://github.com/Bastian-Noel/ALWIS/wiki/Mesures-memoire-detaillees) · [Découvrir le fonctionnement](https://github.com/Bastian-Noel/ALWIS/blob/4a92b17dae2bb5fa81c8317792dc442b4c227b4d/README.md)
 
 ![Mémoire résidente privée mesurée dans quelques scénarios Chromium et Firefox.](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/memory-situations-2026-11-05.png)
 

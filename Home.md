@@ -1,39 +1,51 @@
+<!-- Generated from docs/wiki-home.md; edit the repository source. -->
+
 # Bienvenue dans ALWIS
 
-**Écrivez du code, lancez votre site et travaillez avec vos données dans le navigateur.**
+**Apprenez en construisant : du code PHP à la page web, des lignes SQL au modèle de données.**
 
-[Ouvrir le studio](https://studio.mmi.place/) · [Installer ALWIS](https://github.com/Bastian-Noel/ALWIS/wiki/Installation) · [Télécharger une version](https://github.com/Bastian-Noel/ALWIS/releases)
+[Ouvrir le studio](https://studio.mmi.place/) · [Télécharger la bêta](https://github.com/Bastian-Noel/ALWIS/releases/tag/v2026.11.0-beta.1) · [Installation locale](https://github.com/Bastian-Noel/ALWIS/wiki/Installation)
 
-| Créer ou importer un projet | Écrire et prévisualiser | Explorer SQL et les tables | Tester plusieurs visiteurs |
-|---|---|---|---|
-| ![Accueil : projet, ZIP ou dossier local.](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-start.png) | ![Éditeur de code et aperçu du site.](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-code-light.png) | ![Base, tables et grille de données.](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-data-light.png) | ![Sessions de démonstration du Campus.](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-sessions.png) |
-| [Projets, ZIP et dossiers PC](https://github.com/Bastian-Noel/ALWIS/wiki/Projets-ZIP-et-dossiers) | [Code, formatage et complétion](https://github.com/Bastian-Noel/ALWIS/wiki/Editeur-et-sauvegardes) | [Bases, requêtes SQL et relations](https://github.com/Bastian-Noel/ALWIS/wiki/Bases-SQL-et-relations) | [Exemple Campus](https://github.com/Bastian-Noel/ALWIS/wiki/Campus) |
+![Choisir son projet dans ALWIS.](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-start.png)
 
-## Trouver rapidement un guide
+## Découvrir : voir une application fonctionner
 
-| Vous voulez… | Ouvrez… |
-|---|---|
-| Découvrir l’interface en quelques étapes | [Premiers pas illustrés](https://github.com/Bastian-Noel/ALWIS/wiki/Premiers-pas) |
-| Relier des clés et visualiser le schéma | [Guide SQL et relations](https://github.com/Bastian-Noel/ALWIS/wiki/Bases-SQL-et-relations) · [Capture du schéma](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-schema-light.png) |
-| Enregistrer dans le navigateur ou exporter en ZIP | [Sauvegarder et transporter un projet](https://github.com/Bastian-Noel/ALWIS/wiki/Projets-ZIP-et-dossiers) |
-| Héberger l’édition serveur avec Compose | [Configuration, variables et commandes](https://github.com/Bastian-Noel/ALWIS/wiki/Publication) · [Rôle et limites du conteneur](https://github.com/Bastian-Noel/ALWIS/wiki/Serveur-Docker) |
-| Comprendre les mesures mémoire | [Vue graphique](https://github.com/Bastian-Noel/ALWIS/wiki/Performance) · [Rapport complet](https://github.com/Bastian-Noel/ALWIS/wiki/Mesures-memoire-detaillees) |
+Vous découvrez ALWIS ? Suivez ce parcours dans l’ordre. Vous arriverez à un premier changement visible, puis à une sauvegarde réutilisable.
 
-## Le fonctionnement en un coup d’œil
+1. [Comprendre le studio, le projet et le visiteur](https://github.com/Bastian-Noel/ALWIS/wiki/Comprendre-ALWIS).
+2. [Faire vos premiers pas illustrés](https://github.com/Bastian-Noel/ALWIS/wiki/Premiers-pas).
+3. [Explorer le Campus et ses exercices](https://github.com/Bastian-Noel/ALWIS/wiki/Campus).
+4. [Enregistrer et exporter sans confusion](https://github.com/Bastian-Noel/ALWIS/wiki/Bien-sauvegarder).
 
-```mermaid
-flowchart LR
-  P[Projet dans le navigateur] --> C[Éditeur]
-  C --> A[Aperçu du site]
-  A --> PHP[PHP WebAssembly]
-  PHP -->|si le projet utilise SQL| DB[MariaDB WebAssembly]
-  DB --> O[Données · SQL · Schéma]
-  P --> S[Sauvegarde navigateur]
-  S --> Z[Export ZIP]
-```
+![Trois niveaux de lecture pour avancer à votre rythme.](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/figures/parcours.png)
 
-**Les projets restent dans le navigateur.** Le conteneur Docker sert l’interface ; il n’héberge pas les projets ni le moteur SQL.
+[Version SVG du parcours](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/figures/parcours.svg)
 
-## Aide et guides avancés
+## Pratiquer : choisir une tâche
 
-[Compatibilité](https://github.com/Bastian-Noel/ALWIS/wiki/Compatibilite) · [Mémoire en bref](https://github.com/Bastian-Noel/ALWIS/wiki/Performance) · [Architecture](https://github.com/Bastian-Noel/ALWIS/wiki/Architecture) · [Signaler un problème](https://github.com/Bastian-Noel/ALWIS/issues)
+| Je veux… | Le guide à ouvrir | Ce que je saurai faire |
+|---|---|---|
+| Ouvrir mon propre projet | [Projets, ZIP et dossiers](https://github.com/Bastian-Noel/ALWIS/wiki/Projets-ZIP-et-dossiers) | Distinguer import, dossier du PC et projet du navigateur |
+| Écrire et tester du code | [Éditeur et aperçu](https://github.com/Bastian-Noel/ALWIS/wiki/Editeur-et-sauvegardes) | Retrouver un fichier, travailler au clavier, relancer une page |
+| Voir mes données | [Bases et requêtes SQL](https://github.com/Bastian-Noel/ALWIS/wiki/Bases-SQL-et-relations) | Lire les tables et réaliser une première jointure |
+| Comprendre une cellule | [Types et valeurs](https://github.com/Bastian-Noel/ALWIS/wiki/Types-SQL-et-valeurs) | Distinguer absence, texte, entier exact et décimal |
+| Relier mes tables | [Clés et relations](https://github.com/Bastian-Noel/ALWIS/wiki/Relations-et-cles) | Choisir les références et expliquer une clé composée |
+| Protéger plusieurs écritures | [Transactions](https://github.com/Bastian-Noel/ALWIS/wiki/Transactions-SQL) | Valider ensemble ou annuler des changements SQL |
+| Tester plusieurs utilisateurs | [Collaboration](https://github.com/Bastian-Noel/ALWIS/wiki/Collaboration) | Séparer visiteurs locaux et invités distants |
+| Résoudre un problème | [Dépannage](https://github.com/Bastian-Noel/ALWIS/wiki/Depannage) | Identifier le niveau qui échoue avant d’agir |
+
+![Le schéma relationnel du Campus dans le studio.](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/alwis-schema-light.png)
+
+## Approfondir : suivre la chaîne technique
+
+Pour comprendre le système, commencez par [l’architecture](https://github.com/Bastian-Noel/ALWIS/wiki/Architecture), puis suivez la [requête HTTP](https://github.com/Bastian-Noel/ALWIS/wiki/Requetes-HTTP) jusqu’au runtime. Consultez ensuite le [stockage et ses budgets](https://github.com/Bastian-Noel/ALWIS/wiki/Stockage-et-limites), les [erreurs PHP et leur récupération](https://github.com/Bastian-Noel/ALWIS/wiki/Erreurs-PHP), la [compatibilité HTTP/cURL](https://github.com/Bastian-Noel/ALWIS/wiki/HTTP-et-cURL) et les [preuves de parité](https://github.com/Bastian-Noel/ALWIS/wiki/Parite-PHP).
+
+La [mémoire en bref](https://github.com/Bastian-Noel/ALWIS/wiki/Performance) explique comment lire les mesures ; le [rapport complet](https://github.com/Bastian-Noel/ALWIS/wiki/Mesures-memoire-detaillees) conserve les résultats historiques et leur protocole. La [compilation du WASM](https://github.com/Bastian-Noel/ALWIS/wiki/Compiler-le-WASM) décrit le travail des développeurs.
+
+## Héberger, publier ou contribuer
+
+[Serveur Docker : rôle et installation](https://github.com/Bastian-Noel/ALWIS/wiki/Serveur-Docker) · [Publication et configuration Compose](https://github.com/Bastian-Noel/ALWIS/wiki/Publication) · [Contribuer](https://github.com/Bastian-Noel/ALWIS/wiki/Contribuer) · [Versionnement](https://github.com/Bastian-Noel/ALWIS/wiki/Versions) · [Publication de ce wiki](https://github.com/Bastian-Noel/ALWIS/wiki/Publication-du-wiki).
+
+Le studio en ligne permet l’essai immédiat. La collaboration HTTP distante demande une configuration serveur et une origine HTTPS dédiée. Consultez la [compatibilité](https://github.com/Bastian-Noel/ALWIS/wiki/Compatibilite) avant d’y importer une application existante.
+
+Les limites et l’exception de licence de la bêta sont détaillées dans le [README du dépôt](https://github.com/Bastian-Noel/ALWIS/blob/4a92b17dae2bb5fa81c8317792dc442b4c227b4d/README.md). Les captures montrent le produit publié ; les schémas expliquent son fonctionnement. [Illustrations et sources](https://github.com/Bastian-Noel/ALWIS/wiki/Illustrations).
