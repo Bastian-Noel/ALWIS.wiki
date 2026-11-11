@@ -49,7 +49,7 @@ Les fenêtres d’une même session partagent leurs cookies ; les sessions diff�
 
 L’installation conserve les modifications lors des visites suivantes. Cliquez sur **Enregistrer**, puis **Exporter ZIP** pour une sauvegarde externe des fichiers et bases.
 
-Les sources lisibles de l’exemple sont dans [`fixtures/campus`](https://github.com/Bastian-Noel/ALWIS/tree/f60299261f8530149e87f42b73f6a3ed03f8fdb2/fixtures/campus). Après modification, `npm run school:build` reconstruit le module distribué ; la CI refuse un module qui ne correspond plus aux sources. Le [scénario navigateur](https://github.com/Bastian-Noel/ALWIS/blob/f60299261f8530149e87f42b73f6a3ed03f8fdb2/tests/browser/school-scenario.mjs) contrôle les sessions, PDO/MySQLi, conflits, droits, uploads, médias et reprise.
+Les sources lisibles de l’exemple sont dans [`fixtures/campus`](https://github.com/Bastian-Noel/ALWIS/tree/5b8efc8b93a8b433e664cd2da9fb8ecd596858e6/fixtures/campus). Après modification, `npm run school:build` reconstruit le module distribué ; la CI refuse un module qui ne correspond plus aux sources. Le [scénario navigateur](https://github.com/Bastian-Noel/ALWIS/blob/5b8efc8b93a8b433e664cd2da9fb8ecd596858e6/tests/browser/school-scenario.mjs) contrôle les sessions, PDO/MySQLi, conflits, droits, uploads, médias et reprise.
 
 ## Trois exercices pour comprendre le modèle
 

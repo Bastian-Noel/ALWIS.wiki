@@ -12,7 +12,7 @@ Le ZIP statique et l’image Docker servent le même studio. PHP et MariaDB rest
 
 Le Compose recommandé est réduit à l’image, l’URL publique et au mot de passe d’administration. Il utilise `latest` et garde les tags numérotés disponibles dans [GitHub Packages](https://github.com/Bastian-Noel/ALWIS/pkgs/container/alwis-server) pour figer une version. Le port hôte et le dossier de données ont des valeurs par défaut.
 
-Le fichier [`server/compose.yaml`](https://github.com/Bastian-Noel/ALWIS/blob/f60299261f8530149e87f42b73f6a3ed03f8fdb2/server/compose.yaml) :
+Le fichier [`server/compose.yaml`](https://github.com/Bastian-Noel/ALWIS/blob/5b8efc8b93a8b433e664cd2da9fb8ecd596858e6/server/compose.yaml) :
 
 ```yaml
 services:
@@ -130,7 +130,7 @@ Apache peut appliquer le bloc `.htaccess` fourni. Nginx doit recevoir sa propre 
 | 06 | FTP | Publication manuelle d’un paquet déjà validé |
 | 07 | Conteneur | Publication de l’image issue de ce paquet statique |
 
-Les définitions sont dans [.github/workflows](https://github.com/Bastian-Noel/ALWIS/tree/f60299261f8530149e87f42b73f6a3ed03f8fdb2/.github/workflows). La [référence des Actions et caches](https://github.com/Bastian-Noel/ALWIS/blob/f60299261f8530149e87f42b73f6a3ed03f8fdb2/.github/ACTIONS.md) conserve les détails opérationnels. Les dépendances navigateur utilisent une action et un cache partagés ; npm, les bundles et les archives natives ont des identités de cache distinctes. Un cache accélère, mais ne prouve pas qu’un test a réussi.
+Les définitions sont dans [.github/workflows](https://github.com/Bastian-Noel/ALWIS/tree/5b8efc8b93a8b433e664cd2da9fb8ecd596858e6/.github/workflows). La [référence des Actions et caches](https://github.com/Bastian-Noel/ALWIS/blob/5b8efc8b93a8b433e664cd2da9fb8ecd596858e6/.github/ACTIONS.md) conserve les détails opérationnels. Les dépendances navigateur utilisent une action et un cache partagés ; npm, les bundles et les archives natives ont des identités de cache distinctes. Un cache accélère, mais ne prouve pas qu’un test a réussi.
 
 ## Publier avec 06 — FTP
 
@@ -154,6 +154,6 @@ La publication de l’image et le redémarrage d’une instance sont deux action
 
 La [release 2026.11 Beta 1](https://github.com/Bastian-Noel/ALWIS/releases/tag/v2026.11.0-beta.1) correspond à la révision applicative `be76a72a2067a8ba792089a529d0e52e43cf9e78`. Elle contient le ZIP du studio, les reçus de validation, les sources correspondantes du WASM et les sommes SHA-256. [FTP validé](https://github.com/Bastian-Noel/ALWIS/actions/runs/42938200622) · [Conteneur publié](https://github.com/Bastian-Noel/ALWIS/actions/runs/42940278432).
 
-Les contrôles de licence appliquent l’exception interne de cette bêta aux deux fichiers historiques PHP précisément identifiés. Ils ne retirent pas les notices et n’accordent aucun droit de tiers supplémentaire. [État de publication](https://github.com/Bastian-Noel/ALWIS/blob/f60299261f8530149e87f42b73f6a3ed03f8fdb2/provenance/release-licensing-status.json) · [Politique exécutable](https://github.com/Bastian-Noel/ALWIS/blob/f60299261f8530149e87f42b73f6a3ed03f8fdb2/scripts/publication_policy.py).
+Les contrôles de licence appliquent l’exception interne de cette bêta aux deux fichiers historiques PHP précisément identifiés. Ils ne retirent pas les notices et n’accordent aucun droit de tiers supplémentaire. [État de publication](https://github.com/Bastian-Noel/ALWIS/blob/5b8efc8b93a8b433e664cd2da9fb8ecd596858e6/provenance/release-licensing-status.json) · [Politique exécutable](https://github.com/Bastian-Noel/ALWIS/blob/5b8efc8b93a8b433e664cd2da9fb8ecd596858e6/scripts/publication_policy.py).
 
 Les artefacts Actions ont une durée de rétention limitée. Les pièces jointes de release sont la distribution durable ; les sources et notices de provenance doivent être conservées. [Preuves de validation](https://github.com/Bastian-Noel/ALWIS/wiki/Parite-PHP) · [Compilation WASM](https://github.com/Bastian-Noel/ALWIS/wiki/Compiler-le-WASM).

@@ -32,6 +32,6 @@ La mémoire WASM commence à 256 Mio et peut atteindre 512 Mio dans la configura
 
 L’aperçu distant interactif exige un hôte disponible, les droits appropriés et une origine HTTPS dédiée. Le studio statique peut être essayé sans cette infrastructure. Les profils Campus sont démonstratifs et sans mot de passe.
 
-La publication 2026.11 Beta 1 conserve une exception de licence sur deux fichiers historiques PHP ; les tests fonctionnels ne valent pas autorisation des tiers. Consultez [l’état de licence](https://github.com/Bastian-Noel/ALWIS/blob/f60299261f8530149e87f42b73f6a3ed03f8fdb2/provenance/release-licensing-status.json).
+La publication 2026.11 Beta 1 conserve une exception de licence sur deux fichiers historiques PHP ; les tests fonctionnels ne valent pas autorisation des tiers. Consultez [l’état de licence](https://github.com/Bastian-Noel/ALWIS/blob/5b8efc8b93a8b433e664cd2da9fb8ecd596858e6/provenance/release-licensing-status.json).
 
 [Installer](https://github.com/Bastian-Noel/ALWIS/wiki/Installation) · [Dépanner](https://github.com/Bastian-Noel/ALWIS/wiki/Depannage) · [Voir les preuves de validation](https://github.com/Bastian-Noel/ALWIS/wiki/Parite-PHP)
