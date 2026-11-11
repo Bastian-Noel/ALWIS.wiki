@@ -29,7 +29,7 @@ Une compilation WSL locale a aussi été vérifiée. Son empreinte peut différe
 | Reprise | Sauvegarde validée, redémarrage et interruption forcée | Restauration d’un point de reprise cohérent dans les scénarios testés |
 | Studio complet | Parcours applicatifs des deux navigateurs | Intégration réelle de l’interface et du paquet construit |
 
-Les tests sont dans [tests/browser](https://github.com/Bastian-Noel/ALWIS/tree/4a92b17dae2bb5fa81c8317792dc442b4c227b4d/tests/browser), notamment `native-parity.mjs`, `native-curl.mjs`, `native-error-recovery.mjs`, `collab-native-php-peers.mjs`, `database-stability.mjs`, `load-native.mjs` et `restart-native.mjs`.
+Les tests sont dans [tests/browser](https://github.com/Bastian-Noel/ALWIS/tree/9ae7a5de8e8ab44375d924afdc528342ea6a90b2/tests/browser), notamment `native-parity.mjs`, `native-curl.mjs`, `native-error-recovery.mjs`, `collab-native-php-peers.mjs`, `database-stability.mjs`, `load-native.mjs` et `restart-native.mjs`.
 
 ## De la validation à la publication
 
@@ -41,6 +41,6 @@ Publier une image ne redémarre pas automatiquement une instance Docker déjà e
 
 L’ancien WASM JoomEngine reste un témoin historique ; il ne doit pas être substitué au moteur indépendant publié. Les scripts de restauration vérifient les sources natives, le workflow d’origine, les empreintes WASM/JS et les reçus. Un simple contrôle des sources ne prouve pas qu’une compilation ou une exécution a eu lieu.
 
-Le problème de compatibilité GPL des deux fichiers historiques de formatage PHP reste documenté dans [l’état de licence](https://github.com/Bastian-Noel/ALWIS/blob/4a92b17dae2bb5fa81c8317792dc442b4c227b4d/provenance/release-licensing-status.json). L’autorisation interne de publication de cette bêta ne modifie pas les droits des tiers.
+Le problème de compatibilité GPL des deux fichiers historiques de formatage PHP reste documenté dans [l’état de licence](https://github.com/Bastian-Noel/ALWIS/blob/9ae7a5de8e8ab44375d924afdc528342ea6a90b2/provenance/release-licensing-status.json). L’autorisation interne de publication de cette bêta ne modifie pas les droits des tiers.
 
 [Architecture](https://github.com/Bastian-Noel/ALWIS/wiki/Architecture) · [Compiler le moteur](https://github.com/Bastian-Noel/ALWIS/wiki/Compiler-le-WASM) · [Compatibilité](https://github.com/Bastian-Noel/ALWIS/wiki/Compatibilite) · [Publication](https://github.com/Bastian-Noel/ALWIS/wiki/Publication)

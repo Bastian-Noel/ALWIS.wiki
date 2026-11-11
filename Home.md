@@ -48,4 +48,4 @@ La [mémoire en bref](https://github.com/Bastian-Noel/ALWIS/wiki/Performance) ex
 
 Le studio en ligne permet l’essai immédiat. La collaboration HTTP distante demande une configuration serveur et une origine HTTPS dédiée. Consultez la [compatibilité](https://github.com/Bastian-Noel/ALWIS/wiki/Compatibilite) avant d’y importer une application existante.
 
-Les limites et l’exception de licence de la bêta sont détaillées dans le [README du dépôt](https://github.com/Bastian-Noel/ALWIS/blob/4a92b17dae2bb5fa81c8317792dc442b4c227b4d/README.md). Les captures montrent le produit publié ; les schémas expliquent son fonctionnement. [Illustrations et sources](https://github.com/Bastian-Noel/ALWIS/wiki/Illustrations).
+Les limites et l’exception de licence de la bêta sont détaillées dans le [README du dépôt](https://github.com/Bastian-Noel/ALWIS/blob/9ae7a5de8e8ab44375d924afdc528342ea6a90b2/README.md). Les captures montrent le produit publié ; les schémas expliquent son fonctionnement. [Illustrations et sources](https://github.com/Bastian-Noel/ALWIS/wiki/Illustrations).
