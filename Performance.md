@@ -14,7 +14,7 @@ Le build natif actuel démarre avec 256 Mio de mémoire linéaire et un plafond 
 
 **Pour comprendre l’ordre de grandeur**, comparez d’abord des scénarios complets. Les mesures viennent d’un test Windows du 5 novembre 2026 ; ce n’est pas une promesse de consommation sur chaque ordinateur.
 
-[Lire la méthode et toutes les mesures](https://github.com/Bastian-Noel/ALWIS/wiki/Mesures-memoire-detaillees) · [Découvrir le fonctionnement](https://github.com/Bastian-Noel/ALWIS/blob/02195d7e634ae5117da3a17028c12e777e062ecf/README.md)
+[Lire la méthode et toutes les mesures](https://github.com/Bastian-Noel/ALWIS/wiki/Mesures-memoire-detaillees) · [Découvrir le fonctionnement](https://github.com/Bastian-Noel/ALWIS/blob/f60299261f8530149e87f42b73f6a3ed03f8fdb2/README.md)
 
 ![Mémoire résidente privée mesurée dans quelques scénarios Chromium et Firefox.](https://raw.githubusercontent.com/wiki/Bastian-Noel/ALWIS/assets/docs/images/memory-situations-2026-11-05.png)
 

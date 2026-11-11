@@ -2,7 +2,7 @@
 
 # Développer ALWIS
 
-[← Accueil](https://github.com/Bastian-Noel/ALWIS/blob/02195d7e634ae5117da3a17028c12e777e062ecf/README.md) · [Architecture](https://github.com/Bastian-Noel/ALWIS/wiki/Architecture) · [Hébergement](https://github.com/Bastian-Noel/ALWIS/wiki/Publication)
+[← Accueil](https://github.com/Bastian-Noel/ALWIS/blob/f60299261f8530149e87f42b73f6a3ed03f8fdb2/README.md) · [Architecture](https://github.com/Bastian-Noel/ALWIS/wiki/Architecture) · [Hébergement](https://github.com/Bastian-Noel/ALWIS/wiki/Publication)
 
 ## 1. Préparer les outils
 
@@ -47,21 +47,21 @@ Ajoutez les parcours concernés :
 | Clavier, focus et maintien d’Alt | `tests/browser/keyboard.mjs` |
 | Accueil, projets récents et import ZIP | `tests/browser/launcher.mjs` |
 
-Les tests navigateur nécessitent Playwright et ses navigateurs. La [CI](https://github.com/Bastian-Noel/ALWIS/blob/02195d7e634ae5117da3a17028c12e777e062ecf/.github/workflows/check.yml) décrit leur installation.
+Les tests navigateur nécessitent Playwright et ses navigateurs. La [CI](https://github.com/Bastian-Noel/ALWIS/blob/f60299261f8530149e87f42b73f6a3ed03f8fdb2/.github/workflows/check.yml) décrit leur installation.
 
 ## Repères
 
 - Travaillez sur une branche dédiée et ouvrez une pull request sur `main`. Conservez les tests et les contrôles de licences obligatoires.
-- Suivez le [registre de provenance](https://github.com/Bastian-Noel/ALWIS/blob/02195d7e634ae5117da3a17028c12e777e062ecf/provenance/README.md) et consignez toute copie ou adaptation dans `provenance/reuse-ledger.csv`.
+- Suivez le [registre de provenance](https://github.com/Bastian-Noel/ALWIS/blob/f60299261f8530149e87f42b73f6a3ed03f8fdb2/provenance/README.md) et consignez toute copie ou adaptation dans `provenance/reuse-ledger.csv`.
 - Gardez les licences de chaque composant et vérifiez les notices dans chaque artefact distribué ; le `THIRD-PARTY.txt` de l'éditeur ne couvre pas automatiquement le moteur natif.
-- Consultez [`LICENSE.md`](https://github.com/Bastian-Noel/ALWIS/blob/02195d7e634ae5117da3a17028c12e777e062ecf/LICENSE.md), les [notices tierces](https://github.com/Bastian-Noel/ALWIS/blob/02195d7e634ae5117da3a17028c12e777e062ecf/THIRD-PARTY-NOTICES.md), l'[audit des licences](https://github.com/Bastian-Noel/ALWIS/blob/02195d7e634ae5117da3a17028c12e777e062ecf/provenance/licensing-decision.md) et la [cartographie par composant](https://github.com/Bastian-Noel/ALWIS/blob/02195d7e634ae5117da3a17028c12e777e062ecf/provenance/component-license-map.md) avant toute redistribution. La publication reste bloquée tant que le statut de licence n'est pas `ready`.
+- Consultez [`LICENSE.md`](https://github.com/Bastian-Noel/ALWIS/blob/f60299261f8530149e87f42b73f6a3ed03f8fdb2/LICENSE.md), les [notices tierces](https://github.com/Bastian-Noel/ALWIS/blob/f60299261f8530149e87f42b73f6a3ed03f8fdb2/THIRD-PARTY-NOTICES.md), l'[audit des licences](https://github.com/Bastian-Noel/ALWIS/blob/f60299261f8530149e87f42b73f6a3ed03f8fdb2/provenance/licensing-decision.md) et la [cartographie par composant](https://github.com/Bastian-Noel/ALWIS/blob/f60299261f8530149e87f42b73f6a3ed03f8fdb2/provenance/component-license-map.md) avant toute redistribution. La publication reste bloquée tant que le statut de licence n'est pas `ready`.
 - Ne versionnez pas `build-work/`, `sources/`, `upstream/` ou `node_modules/`.
 - Une validation locale ne prouve pas qu’une version publiée contient la modification.
 
 <details>
 <summary>Modifier le moteur PHP / MariaDB</summary>
 
-1. Suivez la [recette native](https://github.com/Bastian-Noel/ALWIS/blob/02195d7e634ae5117da3a17028c12e777e062ecf/engine/native/build/README.md).
+1. Suivez la [recette native](https://github.com/Bastian-Noel/ALWIS/blob/f60299261f8530149e87f42b73f6a3ed03f8fdb2/engine/native/build/README.md).
 2. Recompilez et validez le moteur modifié.
 3. Après le commit de ses sources, préparez la distribution :
 

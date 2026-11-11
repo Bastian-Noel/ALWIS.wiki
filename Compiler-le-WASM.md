@@ -8,7 +8,7 @@ Ce parcours s’adresse aux développeurs du runtime. Pour utiliser ALWIS, prene
 
 La reconstruction CI utilise Ubuntu 24.04 **Linux x86-64**, PHP **8.4.27** et Emscripten **6.0.6**. WSL Ubuntu sur un PC x86-64 convient pour ce parcours. Travaillez dans le système de fichiers Linux pour éviter le coût d’une grosse compilation dans `/mnt/c` ; gardez un clone dédié et de l’espace pour les sources, objets et archives.
 
-La recette exacte et les dépendances sont dans le [workflow 02](https://github.com/Bastian-Noel/ALWIS/blob/02195d7e634ae5117da3a17028c12e777e062ecf/.github/workflows/native-rebuild-ci.yml). Il installe notamment les outils C/C++, CMake, Ninja, Bison, re2c, Autoconf/Automake, libtool et les dépendances de construction hôte. Ne remplacez pas les versions épinglées par « la dernière » si vous voulez reproduire les conditions du build.
+La recette exacte et les dépendances sont dans le [workflow 02](https://github.com/Bastian-Noel/ALWIS/blob/f60299261f8530149e87f42b73f6a3ed03f8fdb2/.github/workflows/native-rebuild-ci.yml). Il installe notamment les outils C/C++, CMake, Ninja, Bison, re2c, Autoconf/Automake, libtool et les dépendances de construction hôte. Ne remplacez pas les versions épinglées par « la dernière » si vous voulez reproduire les conditions du build.
 
 ## Préparer les sources vérifiées
 
@@ -35,7 +35,7 @@ Les résultats compilés se trouvent sous `build-work/bridge/.native-build/engin
 
 ## Tester les octets réellement construits
 
-Installez les dépendances Node et les navigateurs comme le fait [l’action partagée navigateur](https://github.com/Bastian-Noel/ALWIS/blob/02195d7e634ae5117da3a17028c12e777e062ecf/.github/actions/browser-tests/action.yml), puis utilisez la cible native :
+Installez les dépendances Node et les navigateurs comme le fait [l’action partagée navigateur](https://github.com/Bastian-Noel/ALWIS/blob/f60299261f8530149e87f42b73f6a3ed03f8fdb2/.github/actions/browser-tests/action.yml), puis utilisez la cible native :
 
 ```sh
 export ALWIS_PARITY_RUNTIME_DIST=build-work/bridge/.native-build/engine/wasm/runtime-dist
@@ -63,4 +63,4 @@ Ne concluez pas à une parité uniquement parce que PHP affiche un texte. Il fau
 
 `scripts/restore_independent_native_qa.py` sélectionne un artefact CI autorisé par les verrous et l’identité des entrées natives. Il contrôle WASM, JavaScript, archives et reçus. Les sélections sont consignées sous `build-work/`. Les artefacts Actions expirent ; les sources et reçus de la release constituent la distribution durable.
 
-Une compilation locale peut avoir un hash différent du runner : conservez son propre manifeste. L’exception de publication de la bêta n’est pas une approbation de toutes les versions futures ; le [contrôle de publication](https://github.com/Bastian-Noel/ALWIS/blob/02195d7e634ae5117da3a17028c12e777e062ecf/scripts/publication_policy.py) reste distinct des tests techniques.
+Une compilation locale peut avoir un hash différent du runner : conservez son propre manifeste. L’exception de publication de la bêta n’est pas une approbation de toutes les versions futures ; le [contrôle de publication](https://github.com/Bastian-Noel/ALWIS/blob/f60299261f8530149e87f42b73f6a3ed03f8fdb2/scripts/publication_policy.py) reste distinct des tests techniques.
