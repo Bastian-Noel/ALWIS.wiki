@@ -2,7 +2,7 @@
 
 # Parité du runtime PHP · Migration GPLv2
 
-[Roadmap V1](https://github.com/Bastian-Noel/ALWIS/issues/1) · [Architecture](https://github.com/Bastian-Noel/ALWIS/wiki/Architecture) · [Licences et sources](https://github.com/Bastian-Noel/ALWIS/blob/adec99bd84da83601f82d693ed076cc5241fb8c8/provenance/licensing-repair-progress.md)
+[Roadmap V1](https://github.com/Bastian-Noel/ALWIS/issues/1) · [Architecture](https://github.com/Bastian-Noel/ALWIS/wiki/Architecture) · [Licences et sources](https://github.com/Bastian-Noel/ALWIS/blob/757093b7c97e72e65bbcc2f6263089d589b69e61/provenance/licensing-repair-progress.md)
 
 ## Runtime historique : référence en lecture seule
 

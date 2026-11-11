@@ -80,4 +80,4 @@ Voir [les fonctions et limites du partage](https://github.com/Bastian-Noel/ALWIS
 | Collaboration | `apps/studio/collab/`, `server/collab-hub.mjs` |
 | Image serveur | `server/Dockerfile` |
 
-**Limite de validation :** le patch natif MariaDB alternatif reste expérimental ; ses tests structurels n'attestent pas sa stabilité dans un WASM recompilé. Voir [l'état du remplacement](https://github.com/Bastian-Noel/ALWIS/blob/adec99bd84da83601f82d693ed076cc5241fb8c8/engine/patches/INDEPENDENT-SESSION-MIGRATION.md) et [les droits de distribution](https://github.com/Bastian-Noel/ALWIS/blob/adec99bd84da83601f82d693ed076cc5241fb8c8/LICENSE.md).
+**Limite de validation :** le patch natif MariaDB alternatif reste expérimental ; ses tests structurels n'attestent pas sa stabilité dans un WASM recompilé. Voir [l'état du remplacement](https://github.com/Bastian-Noel/ALWIS/blob/757093b7c97e72e65bbcc2f6263089d589b69e61/engine/patches/INDEPENDENT-SESSION-MIGRATION.md) et [les droits de distribution](https://github.com/Bastian-Noel/ALWIS/blob/757093b7c97e72e65bbcc2f6263089d589b69e61/LICENSE.md).
