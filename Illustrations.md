@@ -6,9 +6,9 @@ Le wiki combine des captures réelles et des schémas pédagogiques. Les premiè
 
 ## Captures du studio publié
 
-Les douze captures de cette refonte ont été produites dans un contexte navigateur jetable depuis `https://studio.mmi.place/`, sur le paquet applicatif `be76a72a2067a8ba792089a529d0e52e43cf9e78`. Le [registre de capture](https://github.com/Bastian-Noel/ALWIS/blob/9ae7a5de8e8ab44375d924afdc528342ea6a90b2/docs/images/capture-metadata.json) précise leur origine et les dimensions. Les vues de travail utilisent 1500 × 1000 pixels ; l’accueil mobile utilise 390 × 844 pixels.
+Les douze captures de cette refonte ont été produites dans un contexte navigateur jetable depuis `https://studio.mmi.place/`, sur le paquet applicatif `be76a72a2067a8ba792089a529d0e52e43cf9e78`. Le [registre de capture](https://github.com/Bastian-Noel/ALWIS/blob/af16fc09219dd336f07addcb7d64d9bf286f3a48/docs/images/capture-metadata.json) précise leur origine et les dimensions. Les vues de travail utilisent 1500 × 1000 pixels ; l’accueil mobile utilise 390 × 844 pixels.
 
-Le [script de capture](https://github.com/Bastian-Noel/ALWIS/blob/9ae7a5de8e8ab44375d924afdc528342ea6a90b2/scripts/capture-doc-screens.mjs) ouvre une copie locale du Campus, change les vues et les thèmes, puis crée une table pédagogique pour illustrer les valeurs. Il n’édite aucun projet distant. Il dépend de la version d’interface ciblée ; relisez ses sélecteurs lors d’une future mise à jour.
+Le [script de capture](https://github.com/Bastian-Noel/ALWIS/blob/af16fc09219dd336f07addcb7d64d9bf286f3a48/scripts/capture-doc-screens.mjs) ouvre une copie locale du Campus, change les vues et les thèmes, puis crée une table pédagogique pour illustrer les valeurs. Il n’édite aucun projet distant. Il dépend de la version d’interface ciblée ; relisez ses sélecteurs lors d’une future mise à jour.
 
 ## Planches explicatives
 
@@ -25,7 +25,7 @@ node scripts/render-doc-figures.mjs
 
 Le rendu utilise Playwright déjà installé sous `build-work/php/node_modules/` et Chromium. Le script vérifie que le texte reste dans le canevas ; la vérification visuelle reste nécessaire pour les espacements et les liens. La [publication du wiki](https://github.com/Bastian-Noel/ALWIS/wiki/Publication-du-wiki) copie les PNG et SVG référencés sans dépendre d’un service de diagrammes distant.
 
-Les conditions de la documentation et des visuels figurent dans [LICENSE.md](https://github.com/Bastian-Noel/ALWIS/blob/9ae7a5de8e8ab44375d924afdc528342ea6a90b2/LICENSE.md). Les logos et composants tiers conservent leurs propres droits.
+Les conditions de la documentation et des visuels figurent dans [LICENSE.md](https://github.com/Bastian-Noel/ALWIS/blob/af16fc09219dd336f07addcb7d64d9bf286f3a48/LICENSE.md). Les logos et composants tiers conservent leurs propres droits.
 
 ## Galerie : les mêmes outils en thème sombre
 

@@ -12,7 +12,7 @@ Le ZIP statique et l’image Docker servent le même studio. PHP et MariaDB rest
 
 Le Compose recommandé est réduit à l’image, l’URL publique et au mot de passe d’administration. Il utilise `latest` et garde les tags numérotés disponibles dans [GitHub Packages](https://github.com/Bastian-Noel/ALWIS/pkgs/container/alwis-server) pour figer une version. Le port hôte et le dossier de données ont des valeurs par défaut.
 
-Le fichier [`server/compose.yaml`](https://github.com/Bastian-Noel/ALWIS/blob/9ae7a5de8e8ab44375d924afdc528342ea6a90b2/server/compose.yaml) :
+Le fichier [`server/compose.yaml`](https://github.com/Bastian-Noel/ALWIS/blob/af16fc09219dd336f07addcb7d64d9bf286f3a48/server/compose.yaml) :
 
 ```yaml
 services:
@@ -26,9 +26,11 @@ services:
       - no-new-privileges:true
     user: "10001:10001"
     environment:
-      PUBLIC_BASE_URL: ${PUBLIC_BASE_URL:?Définissez PUBLIC_BASE_URL dans .env}
-      TRUST_PROXY: ${TRUST_PROXY:-true}
-      ALWIS_PREVIEW_ORIGIN: ${ALWIS_PREVIEW_ORIGIN:-}
+      ALWIS_BASE_URL: ${ALWIS_BASE_URL:-${PUBLIC_BASE_URL:?Définissez ALWIS_BASE_URL dans .env}}
+      ALWIS_TRUST_PROXY: ${ALWIS_TRUST_PROXY:-${TRUST_PROXY:-true}}
+      ALWIS_PREVIEW_URL: ${ALWIS_PREVIEW_URL:-${ALWIS_PREVIEW_ORIGIN:-}}
+      ALWIS_PREVIEW_MODE: ${ALWIS_PREVIEW_MODE:-}
+      ALWIS_GUEST_PREVIEW_STATIC: ${ALWIS_GUEST_PREVIEW_STATIC:-true}
       ALWIS_ADMIN_PASSWORD: ${ALWIS_ADMIN_PASSWORD:?Définissez ALWIS_ADMIN_PASSWORD dans .env}
     ports:
       - "127.0.0.1:${ALWIS_PORT:-3100}:3000"
@@ -61,11 +63,11 @@ cp .env.example .env
 Il contient les deux valeurs à fournir :
 
 ```dotenv
-PUBLIC_BASE_URL=https://alwis.example.org
+ALWIS_BASE_URL=https://alwis.example.org
 ALWIS_ADMIN_PASSWORD=
 ```
 
-Générez le mot de passe avec `openssl rand -hex 32`, collez la sortie dans `.env`, puis protégez le fichier avec `chmod 600 .env`. Compose passe le mot de passe directement dans `ALWIS_ADMIN_PASSWORD`; aucun fichier de mot de passe ni secret Docker n’est utilisé. Ne versionnez jamais `.env`. Les personnes ayant accès à l’hôte Docker peuvent lire l’environnement du conteneur avec `docker inspect`.
+Choisissez le mot de passe administrateur ; `openssl rand -hex 32` permet aussi d’en générer un. Renseignez-le dans `.env`, puis protégez le fichier avec `chmod 600 .env`. Compose passe le mot de passe directement dans `ALWIS_ADMIN_PASSWORD`; aucun fichier de mot de passe ni secret Docker n’est utilisé. Ne versionnez jamais `.env`. Les personnes ayant accès à l’hôte Docker peuvent lire l’environnement du conteneur avec `docker inspect`.
 
 Le bind mount conserve SQLite dans `./data` à côté de `compose.yaml`, monté sous `/data` dans le conteneur. Préparez ses permissions pour l’utilisateur non-root :
 
@@ -88,12 +90,14 @@ Ouvrez `https://alwis.example.org/admin/server` derrière HTTPS. Le reverse prox
 
 | Priorité | Variable | Type et valeur conseillée | Rôle |
 |---|---|---|---|
-| Obligatoire | `PUBLIC_BASE_URL` | URL HTTPS publique ; HTTP permis sur localhost | Adresse canonique de l’instance. Le Compose refuse de démarrer si elle n’est pas définie. |
-| Obligatoire | `ALWIS_ADMIN_PASSWORD` | Au moins 20 octets ; `openssl rand -hex 32` produit 32 octets aléatoires | Mot de passe HTTP Basic de `/admin/server`, transmis directement dans l’environnement du conteneur. |
+| Obligatoire | `ALWIS_BASE_URL` | URL HTTPS publique ; HTTP permis sur localhost | Adresse canonique de l’instance. Le Compose refuse de démarrer si elle n’est pas définie. |
+| Obligatoire | `ALWIS_ADMIN_PASSWORD` | Non vide, sans longueur minimale imposée | Mot de passe HTTP Basic de `/admin/server`, transmis directement dans l’environnement du conteneur. |
+| Facultatif | `ALWIS_PREVIEW_MODE` | `static` (défaut) ou `interactive` | Deux modes imposés par le déploiement, sans option dans la fenêtre de partage. |
+| Facultatif | `ALWIS_PREVIEW_URL` | Origine HTTPS, éventuellement un sous-domaine | En mode interactif, les pages invitées utilisent cette origine. Si elle est vide ou identique au studio, chaque invité doit confirmer sa confiance ; un refus conserve le miroir statique. |
 | Recommandée | `ALWIS_PORT` | Entier, `3100` par défaut | Port hôte auquel se connecte le reverse proxy. Le service n’écoute publiquement que sur la boucle locale; le port interne reste `3000`. |
 | Recommandée | `ALWIS_DATA_DIR` | Dossier hôte, `./data` par défaut | Répertoire bind-mounté vers `/data` dans le conteneur. Il conserve la base SQLite des réglages; l’UID conteneur `10001` doit pouvoir y écrire. |
 | Optionnelle | `ALWIS_SERVER_IMAGE` | `ghcr.io/bastian-noel/alwis-server:latest` par défaut | Permet de choisir un tag de version précis au lieu de `latest`. Les tags sont listés dans [GitHub Packages](https://github.com/Bastian-Noel/ALWIS/pkgs/container/alwis-server). |
-| Optionnelle | `TRUST_PROXY` | Booléen, `true` dans ce Compose derrière le proxy local | Lit `X-Forwarded-Proto` pour reconnaître HTTPS après terminaison TLS. Mettez `false` si aucun proxy de confiance n’est utilisé. |
+| Optionnelle | `ALWIS_TRUST_PROXY` | Booléen, `true` dans ce Compose derrière le proxy local | Lit `X-Forwarded-Proto` pour reconnaître HTTPS après terminaison TLS. Mettez `false` si aucun proxy de confiance n’est utilisé. |
 | Optionnelle | `ALLOWED_ORIGINS` | Origines HTTPS exactes, séparées par des virgules ; vide par défaut | À configurer seulement si l’interface et l’API sont servies depuis des origines différentes. L’origine de l’instance est déjà autorisée. |
 | Optionnelle | `ALWIS_ADMIN_USER` | `admin` par défaut | Nom utilisé avec le mot de passe pour l’authentification d’administration. |
 | Diagnostic | `ALWIS_LOG_LEVEL` | `info` par défaut ; `warn` ou `error` pour réduire le journal | Niveau initial des logs. Les changements enregistrés dans `/admin/server` sont ensuite conservés dans SQLite. Les commandes `docker compose logs` et `docker stats` servent au diagnostic. |
@@ -126,7 +130,7 @@ Apache peut appliquer le bloc `.htaccess` fourni. Nginx doit recevoir sa propre 
 | 06 | FTP | Publication manuelle d’un paquet déjà validé |
 | 07 | Conteneur | Publication de l’image issue de ce paquet statique |
 
-Les définitions sont dans [.github/workflows](https://github.com/Bastian-Noel/ALWIS/tree/9ae7a5de8e8ab44375d924afdc528342ea6a90b2/.github/workflows). La [référence des Actions et caches](https://github.com/Bastian-Noel/ALWIS/blob/9ae7a5de8e8ab44375d924afdc528342ea6a90b2/.github/ACTIONS.md) conserve les détails opérationnels. Les dépendances navigateur utilisent une action et un cache partagés ; npm, les bundles et les archives natives ont des identités de cache distinctes. Un cache accélère, mais ne prouve pas qu’un test a réussi.
+Les définitions sont dans [.github/workflows](https://github.com/Bastian-Noel/ALWIS/tree/af16fc09219dd336f07addcb7d64d9bf286f3a48/.github/workflows). La [référence des Actions et caches](https://github.com/Bastian-Noel/ALWIS/blob/af16fc09219dd336f07addcb7d64d9bf286f3a48/.github/ACTIONS.md) conserve les détails opérationnels. Les dépendances navigateur utilisent une action et un cache partagés ; npm, les bundles et les archives natives ont des identités de cache distinctes. Un cache accélère, mais ne prouve pas qu’un test a réussi.
 
 ## Publier avec 06 — FTP
 
@@ -150,6 +154,6 @@ La publication de l’image et le redémarrage d’une instance sont deux action
 
 La [release 2026.11 Beta 1](https://github.com/Bastian-Noel/ALWIS/releases/tag/v2026.11.0-beta.1) correspond à la révision applicative `be76a72a2067a8ba792089a529d0e52e43cf9e78`. Elle contient le ZIP du studio, les reçus de validation, les sources correspondantes du WASM et les sommes SHA-256. [FTP validé](https://github.com/Bastian-Noel/ALWIS/actions/runs/42938200622) · [Conteneur publié](https://github.com/Bastian-Noel/ALWIS/actions/runs/42940278432).
 
-Les contrôles de licence appliquent l’exception interne de cette bêta aux deux fichiers historiques PHP précisément identifiés. Ils ne retirent pas les notices et n’accordent aucun droit de tiers supplémentaire. [État de publication](https://github.com/Bastian-Noel/ALWIS/blob/9ae7a5de8e8ab44375d924afdc528342ea6a90b2/provenance/release-licensing-status.json) · [Politique exécutable](https://github.com/Bastian-Noel/ALWIS/blob/9ae7a5de8e8ab44375d924afdc528342ea6a90b2/scripts/publication_policy.py).
+Les contrôles de licence appliquent l’exception interne de cette bêta aux deux fichiers historiques PHP précisément identifiés. Ils ne retirent pas les notices et n’accordent aucun droit de tiers supplémentaire. [État de publication](https://github.com/Bastian-Noel/ALWIS/blob/af16fc09219dd336f07addcb7d64d9bf286f3a48/provenance/release-licensing-status.json) · [Politique exécutable](https://github.com/Bastian-Noel/ALWIS/blob/af16fc09219dd336f07addcb7d64d9bf286f3a48/scripts/publication_policy.py).
 
 Les artefacts Actions ont une durée de rétention limitée. Les pièces jointes de release sont la distribution durable ; les sources et notices de provenance doivent être conservées. [Preuves de validation](https://github.com/Bastian-Noel/ALWIS/wiki/Parite-PHP) · [Compilation WASM](https://github.com/Bastian-Noel/ALWIS/wiki/Compiler-le-WASM).
